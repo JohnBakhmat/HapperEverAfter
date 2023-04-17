@@ -7,6 +7,7 @@ public class PlayerMovement : MonoBehaviour
 
     float horizontalInput = 0f;
     bool jump = false;
+    bool crouch = false;
 
     void Update()
     {
@@ -17,6 +18,10 @@ public class PlayerMovement : MonoBehaviour
             jump = true;
         }
 
+        if (Input.GetButtonDown("Crouch"))
+        {
+            crouch = true;
+        }
 
     }
 
@@ -24,7 +29,8 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        controller.Move(horizontalInput * Time.fixedDeltaTime, false, jump);
+        controller.Move(horizontalInput * Time.fixedDeltaTime, crouch, jump);
         jump = false;
+        crouch = false;
     }
 }
