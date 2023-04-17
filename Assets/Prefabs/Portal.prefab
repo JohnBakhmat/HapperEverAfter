@@ -12,8 +12,9 @@ GameObject:
   - component: {fileID: 1154502385050413738}
   - component: {fileID: 7004196059827255721}
   - component: {fileID: 4618503936714008442}
+  - component: {fileID: 3543417460726686862}
   m_Layer: 0
-  m_Name: Door
+  m_Name: Portal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -142,3 +143,15 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: 0}
   m_Size: {x: 40.62373, y: 74.36023}
   m_Direction: 0
+--- !u!114 &3543417460726686862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6016633658573500399}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e3c8b9f4482463b42a5d773c54722156, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
