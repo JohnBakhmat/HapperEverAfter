@@ -8,6 +8,7 @@ public class PlayerMovement : MonoBehaviour
     float horizontalInput = 0f;
     bool jump = false;
     bool crouch = false;
+    bool dash = false;
 
     void Update()
     {
@@ -23,6 +24,11 @@ public class PlayerMovement : MonoBehaviour
             crouch = true;
         }
 
+        if (Input.GetButtonDown("Dash"))
+        {
+            dash = true;
+        }
+
     }
 
 
@@ -30,7 +36,11 @@ public class PlayerMovement : MonoBehaviour
     void FixedUpdate()
     {
         controller.Move(horizontalInput * Time.fixedDeltaTime, crouch, jump);
+        controller.Dash(dash);
+
+        dash = false;
         jump = false;
         crouch = false;
+
     }
 }

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -11,6 +12,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Transform m_GroundCheck;                           // A position marking where to check if the player is grounded.
     [SerializeField] private Transform m_CeilingCheck;                          // A position marking where to check for ceilings
     [SerializeField] private Collider2D m_CrouchDisableCollider;                // A collider that will be disabled when crouching
+    [SerializeField] private TrailRenderer m_TrailRenderer;                // A collider that will be disabled when crouching
 
     const float k_GroundedRadius = .2f; // Radius of the overlap circle to determine if grounded
     private bool m_Grounded;            // Whether or not the player is grounded.
@@ -19,7 +21,14 @@ public class PlayerController : MonoBehaviour
     private bool m_FacingRight = true;  // For determining which way the player is currently facing.
     private Vector3 m_Velocity = Vector3.zero;
 
+    private bool canDash = true;
+    private bool m_isDashing;
+    [SerializeField] private float dashingPower = 24f;
+    [SerializeField] private float dashingTime = 0.2f;
+    [SerializeField] private float dashingCooldown = 1f;
+
     public bool IsFacingRight { get { return m_FacingRight; } }
+    public bool IsDashing { get { return m_isDashing; } }
 
 
     [Header("Events")]
@@ -32,6 +41,23 @@ public class PlayerController : MonoBehaviour
 
     public BoolEvent OnCrouchEvent;
     private bool m_wasCrouching = false;
+
+
+    private IEnumerator Dash()
+    {
+        canDash = false;
+        m_isDashing = true;
+        float originalGravity = m_Rigidbody2D.gravityScale;
+        m_Rigidbody2D.gravityScale = 0f;
+        m_Rigidbody2D.velocity = new Vector2(transform.localScale.x * dashingPower, 0f);
+        m_TrailRenderer.emitting = true;
+        yield return new WaitForSeconds(dashingTime);
+        m_TrailRenderer.emitting = false;
+        m_Rigidbody2D.gravityScale = originalGravity;
+        m_isDashing = false;
+        yield return new WaitForSeconds(dashingCooldown);
+        canDash = true;
+    }
 
     private void Awake()
     {
@@ -63,6 +89,13 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public void Dash(bool dash)
+    {
+
+        if (!dash || !canDash) return;
+
+        StartCoroutine(Dash());
+    }
 
     public void Move(float move, bool crouch, bool jump)
     {
