@@ -39,7 +39,7 @@ public class InteractionUI : MonoBehaviour
 
     void Update()
     {
-        if (pc.IsFacingRight)
+        if (!pc.IsFacingRight)
         {
             sr.flipX = true;
         }
