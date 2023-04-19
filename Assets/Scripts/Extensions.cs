@@ -7,7 +7,7 @@ public static class Extensions
         return hit.transform.GetComponent<Interactable>();
     }
 
-    public static void Interact(this RaycastHit2D hit, GameObject caller)
+    public static void Interact(this RaycastHit2D hit, PlayerInteraction caller)
     {
         hit.transform.GetComponent<Interactable>().Interact(caller);
 

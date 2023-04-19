@@ -2,7 +2,7 @@ using UnityEngine;
 
 public abstract class Interactable : MonoBehaviour
 {
-    public abstract void Interact(GameObject caller);
+    public abstract void Interact(PlayerInteraction caller);
 
 
     private void OnTriggerEnter2D(Collider2D collider)

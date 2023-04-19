@@ -1,0 +1,2 @@
+public class TreeThin : Hideable
+{ }

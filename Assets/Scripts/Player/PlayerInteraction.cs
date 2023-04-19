@@ -8,6 +8,7 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private InteractionUI interactionUI;
     [SerializeField] private Vector2 boxSize = new Vector2(0.1f, 1f);
 
+    public bool isHidden;
 
     public void HideInteractionIcon()
     {
@@ -33,10 +34,24 @@ public class PlayerInteraction : MonoBehaviour
             var interactable = hits.Where(hit => hit.IsInteractable()).FirstOrDefault();
             if (interactable)
             {
-                interactable.Interact(this.gameObject);
+                interactable.Interact(this);
             }
         }
 
+    }
+
+    public void Hide(Hideable where)
+    {
+        isHidden = true;
+        gameObject.GetComponent<PlayerMovement>().enabled = false;
+        gameObject.GetComponent<Rigidbody2D>().velocity = new Vector2(0, 0);
+        transform.position = where.transform.position;
+    }
+
+    public void UnHide(Hideable where)
+    {
+        isHidden = false;
+        this.gameObject.GetComponent<PlayerMovement>().enabled = true;
     }
 
 
