@@ -5,8 +5,17 @@ public class PlayerShadow : MonoBehaviour
     [SerializeField] private Shadow shadow;
     [SerializeField] private LayerMask groundLayerMask;
     [SerializeField] private float maxWidth = 1.5f;
+    [SerializeField] private PlayerInteraction player;
     // Update is called once per frame
     void Update()
+    {
+        if (!player.IsHidden)
+        {
+            CastShadow();
+        }
+    }
+
+    private void CastShadow()
     {
         var ray = Physics2D.Raycast(transform.position, Vector2.down, 100, groundLayerMask);
         var vectorLeft30Deg = Quaternion.Euler(0, 0, 30) * Vector2.down;
@@ -33,7 +42,10 @@ public class PlayerShadow : MonoBehaviour
             shadow.transform.rotation = GetRotation(leftHit, centerHit, rightHit);
         }
     }
-
+    public void SetActive(bool value)
+    {
+        shadow.SetActive(value);
+    }
 
     Quaternion GetRotation(Vector2 left, Vector2 center, Vector2 right)
     {

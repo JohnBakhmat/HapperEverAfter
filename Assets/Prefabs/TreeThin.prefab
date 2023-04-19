@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4320412849205834823}
   - component: {fileID: 5627389588999845233}
   - component: {fileID: 6471681337157755409}
+  - component: {fileID: 8630452187692448232}
   m_Layer: 0
   m_Name: TreeThin
   m_TagString: Untagged
@@ -130,3 +131,18 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 3.25, y: 12.5}
   m_EdgeRadius: 0
+--- !u!114 &8630452187692448232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1036987527985919423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf3a21eeda2a3734e831e9baceb5fa1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hiddenSprite: {fileID: -1664097414, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
+  defaultSprite: {fileID: -1379142070, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
+  sr: {fileID: 5627389588999845233}

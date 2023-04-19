@@ -72,8 +72,8 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
+    textureCompression: 0
+    compressionQuality: 100
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
@@ -178,7 +178,7 @@ TextureImporter:
         width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -199,7 +199,7 @@ TextureImporter:
         width: 32
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -207,6 +207,69 @@ TextureImporter:
       bones: []
       spriteID: 052c6e5591345c24e9fa5257cc2cb6c8
       internalID: 169369635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trees_thin_0_hidden
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 254
+        width: 13
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0be33f4866d281b4db2d915a7a1b4895
+      internalID: -1596754208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trees_thin_1_hidden
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 254
+        width: 13
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44b9743c593bad94888f9438bd04b26b
+      internalID: -1664097414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trees_thin_2_hidden
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 254
+        width: 13
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35e85272f08726646a44bdc3037c7a1d
+      internalID: -1974389802
       vertices: []
       indices: 
       edges: []
@@ -225,8 +288,11 @@ TextureImporter:
       trees_thick_0: -166175812
       trees_thick_1: 169369635
       trees_thin_0: 1485715217
+      trees_thin_0_hidden: -1596754208
       trees_thin_1: -1379142070
+      trees_thin_1_hidden: -1664097414
       trees_thin_2: 2108419138
+      trees_thin_2_hidden: -1974389802
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
