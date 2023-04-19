@@ -107,10 +107,10 @@ SpriteRenderer:
   m_SortingOrder: 2
   m_Sprite: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_FlipX: 0
+  m_FlipX: 1
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.32, y: 0.32}
+  m_Size: {x: 0.16, y: 0.16}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
@@ -128,7 +128,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1aa9c2b4c2aac81489e41dd2cb794332, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  shown: {fileID: 21300000, guid: 19370790a791d4fc99ee3830251366f8, type: 3}
+  shown: {fileID: 599949714, guid: e8891e8e7d4e7a241a77fdb6b8b93438, type: 3}
   hidden: {fileID: 0}
   sr: {fileID: 4333073856882189183}
   pc: {fileID: 3239934083241261649}
