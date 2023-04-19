@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2444132516156633914}
   - component: {fileID: 544583256894132741}
   - component: {fileID: 4196396823065000080}
+  - component: {fileID: 6136393300361718409}
   m_Layer: 0
   m_Name: DeathZone
   m_TagString: Death
@@ -130,3 +131,15 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &6136393300361718409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6943102962936180386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cabc06bf5c72cf4c9a58c432cacf0c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
