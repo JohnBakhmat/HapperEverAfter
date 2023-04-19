@@ -14,21 +14,24 @@ public class PlayerShadow : MonoBehaviour
         var leftRay = Physics2D.Raycast(transform.position, vectorLeft30Deg, 100, groundLayerMask);
         var rightRay = Physics2D.Raycast(transform.position, vectorRight30Deg, 100, groundLayerMask);
 
-        var centerHit = ray.point;
-        var leftHit = leftRay.point;
-        var rightHit = rightRay.point;
+        if (ray.collider)
+        {
+            var centerHit = ray.point;
+            var leftHit = leftRay.point;
+            var rightHit = rightRay.point;
 
 
 
-        var distance = Vector2.Distance(transform.position, centerHit);
-        var width = maxWidth / distance;
+            var distance = Vector2.Distance(transform.position, centerHit);
+            var width = maxWidth / distance;
 
-        shadow.SetActive(width > 0.5f);
+            shadow.SetActive(width > 0.5f);
 
 
-        shadow.transform.localScale = new Vector3(width, 1, 1);
-        shadow.transform.position = ray.point;
-        shadow.transform.rotation = GetRotation(leftHit, centerHit, rightHit);
+            shadow.transform.localScale = new Vector3(width, 1, 1);
+            shadow.transform.position = ray.point;
+            shadow.transform.rotation = GetRotation(leftHit, centerHit, rightHit);
+        }
     }
 
 
