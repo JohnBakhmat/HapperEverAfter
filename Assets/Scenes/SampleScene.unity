@@ -1211,6 +1211,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5627389588999845233, guid: a62a64d750f7e964998b98ad2653d477, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1485715217, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
+    - target: {fileID: 8630452187692448232, guid: a62a64d750f7e964998b98ad2653d477, type: 3}
+      propertyPath: hiddenSprite
+      value: 
+      objectReference: {fileID: -1596754208, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
+    - target: {fileID: 8630452187692448232, guid: a62a64d750f7e964998b98ad2653d477, type: 3}
+      propertyPath: defaultSprite
+      value: 
+      objectReference: {fileID: 1485715217, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
