@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3756907985797595925
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1875032664518279829}
+  m_Layer: 0
+  m_Name: Inventory
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1875032664518279829
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3756907985797595925}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1613254557977608896}
+  m_RootOrder: -1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3829051517500125635
 GameObject:
   m_ObjectHideFlags: 0
@@ -242,11 +273,12 @@ GameObject:
   - component: {fileID: 7284379722473403046}
   - component: {fileID: 6775581067017597990}
   - component: {fileID: 2888410071403915261}
+  - component: {fileID: 3958214498539698869}
   - component: {fileID: 3239934083241261649}
+  - component: {fileID: 486250024340632042}
   - component: {fileID: 2318570633073282398}
   - component: {fileID: 960395503061457652}
   - component: {fileID: 7565162797737251413}
-  - component: {fileID: 3958214498539698869}
   - component: {fileID: 2458327463998920207}
   m_Layer: 0
   m_Name: Player
@@ -271,6 +303,7 @@ Transform:
   - {fileID: 2204458308541100094}
   - {fileID: 2623369867950219645}
   - {fileID: 3588441164316103266}
+  - {fileID: 1875032664518279829}
   m_Father: {fileID: 0}
   m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -388,83 +421,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &3239934083241261649
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6677611169427204116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b5afba2cb2aa94846a8394f35439fe5c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_JumpForce: 750
-  m_CrouchSpeed: 0.36
-  m_MovementSmoothing: 0.05
-  m_AirControl: 1
-  m_WhatIsGround:
-    serializedVersion: 2
-    m_Bits: 64
-  m_GroundCheck: {fileID: 7606950793145349926}
-  m_CeilingCheck: {fileID: 2204458308541100094}
-  m_CrouchDisableCollider: {fileID: 0}
-  m_TrailRenderer: {fileID: 3958214498539698869}
-  dashingPower: 50
-  dashingTime: 0.2
-  dashingCooldown: 1
-  OnLandEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  OnCrouchEvent:
-    m_PersistentCalls:
-      m_Calls: []
---- !u!114 &2318570633073282398
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6677611169427204116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: aa149ce1a1bc68445b07f9cb7fd39f01, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  controller: {fileID: 3239934083241261649}
-  runSpeed: 40
---- !u!114 &960395503061457652
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6677611169427204116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 667f389b0adeae0498f2b85c70fc479b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  interactionUI: {fileID: 8959220392209032324}
-  boxSize: {x: 0.1, y: 1}
-  playerMovement: {fileID: 2318570633073282398}
-  spriteRenderer: {fileID: 7284379722473403046}
-  shadow: {fileID: 2458327463998920207}
-  rb: {fileID: 2888410071403915261}
---- !u!114 &7565162797737251413
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6677611169427204116}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6f05c0dbcf70bf7499a2a9fcd1d6fe56, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  deathScreen: {fileID: 0}
 --- !u!96 &3958214498539698869
 TrailRenderer:
   serializedVersion: 3
@@ -578,6 +534,98 @@ TrailRenderer:
   m_Autodestruct: 0
   m_Emitting: 0
   m_ApplyActiveColorSpace: 1
+--- !u!114 &3239934083241261649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6677611169427204116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5afba2cb2aa94846a8394f35439fe5c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_JumpForce: 750
+  m_CrouchSpeed: 0.36
+  m_MovementSmoothing: 0.05
+  m_AirControl: 1
+  m_WhatIsGround:
+    serializedVersion: 2
+    m_Bits: 64
+  m_GroundCheck: {fileID: 7606950793145349926}
+  m_CeilingCheck: {fileID: 2204458308541100094}
+  m_CrouchDisableCollider: {fileID: 0}
+  m_TrailRenderer: {fileID: 3958214498539698869}
+  dashingPower: 50
+  dashingTime: 0.2
+  dashingCooldown: 1
+  OnLandEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  OnCrouchEvent:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &486250024340632042
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6677611169427204116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87a325eaa8163684995324870cd714a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  size: 0
+  itemsInside: 0
+  invGameObject: {fileID: 3756907985797595925}
+--- !u!114 &2318570633073282398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6677611169427204116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa149ce1a1bc68445b07f9cb7fd39f01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  controller: {fileID: 3239934083241261649}
+  runSpeed: 40
+--- !u!114 &960395503061457652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6677611169427204116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 667f389b0adeae0498f2b85c70fc479b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  interactionUI: {fileID: 8959220392209032324}
+  boxSize: {x: 0.1, y: 1}
+  playerMovement: {fileID: 2318570633073282398}
+  spriteRenderer: {fileID: 7284379722473403046}
+  shadow: {fileID: 2458327463998920207}
+  rb: {fileID: 2888410071403915261}
+--- !u!114 &7565162797737251413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6677611169427204116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f05c0dbcf70bf7499a2a9fcd1d6fe56, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  deathScreen: {fileID: 0}
 --- !u!114 &2458327463998920207
 MonoBehaviour:
   m_ObjectHideFlags: 0

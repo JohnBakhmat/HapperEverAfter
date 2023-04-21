@@ -75,7 +75,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
-  m_Sprite: {fileID: -1379142070, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
+  m_Sprite: {fileID: 1485715217, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -143,6 +143,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf3a21eeda2a3734e831e9baceb5fa1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hiddenSprite: {fileID: -1664097414, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
-  defaultSprite: {fileID: -1379142070, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
+  hiddenSprite: {fileID: -1596754208, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
+  defaultSprite: {fileID: 1485715217, guid: 7fa483e30c847b64f945eb0b6903dc27, type: 3}
   sr: {fileID: 5627389588999845233}

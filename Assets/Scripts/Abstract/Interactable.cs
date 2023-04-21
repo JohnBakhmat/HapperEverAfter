@@ -5,7 +5,7 @@ public abstract class Interactable : MonoBehaviour
     public abstract void Interact(PlayerInteraction caller);
 
 
-    private void OnTriggerEnter2D(Collider2D collider)
+    protected void OnTriggerEnter2D(Collider2D collider)
     {
         if (collider.CompareTag("Player"))
         {
@@ -13,7 +13,7 @@ public abstract class Interactable : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit2D(Collider2D collider)
+    protected void OnTriggerExit2D(Collider2D collider)
     {
         if (collider.CompareTag("Player"))
         {
