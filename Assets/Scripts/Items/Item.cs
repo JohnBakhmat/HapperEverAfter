@@ -5,6 +5,9 @@ public abstract class Item : Interactable
 {
     [SerializeField] protected float cooldownTime = 1f;
     [SerializeField] protected bool canUse = true;
+    [SerializeField] public Sprite icon;
+
+    public bool CanUse { get => canUse; }
 
     public override void Interact(PlayerInteraction caller)
     {

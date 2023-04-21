@@ -8,7 +8,9 @@ public class PlayerInventory : MonoBehaviour
     [SerializeField] private int itemsInside;
     [SerializeField] private GameObject invGameObject;
     public bool IsFull { get => items.Count >= size; }
-    private List<Item> items = new List<Item>();
+    public bool IsEmpty { get => items.Count == 0; }
+
+    public List<Item> items = new List<Item>();
 
     public void PickUp(Item item)
     {
