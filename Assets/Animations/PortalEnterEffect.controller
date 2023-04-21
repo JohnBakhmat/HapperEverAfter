@@ -38,7 +38,7 @@ AnimatorState:
   m_Transitions:
   - {fileID: -7592057381145018456}
   m_StateMachineBehaviours:
-  - {fileID: 7482311223706695551}
+  - {fileID: -3009547585755109339}
   m_Position: {x: 50, y: 50, z: 0}
   m_IKOnFeet: 0
   m_WriteDefaultValues: 1
@@ -75,6 +75,18 @@ AnimatorStateTransition:
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
+--- !u!114 &-3009547585755109339
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ded4dd289c075c42b914b274ee2e8aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1107 &-1616880767323714652
 AnimatorStateMachine:
   serializedVersion: 6
