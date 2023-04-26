@@ -1206,6 +1206,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a62a64d750f7e964998b98ad2653d477, type: 3}
+--- !u!1 &1587364191 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6677611169427204116, guid: df3dca2d470b19c40951b38e0e941201, type: 3}
+  m_PrefabInstance: {fileID: 335507855207694817}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1643563141
 GameObject:
   m_ObjectHideFlags: 0
@@ -1682,10 +1687,22 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 486250024340632042, guid: df3dca2d470b19c40951b38e0e941201, type: 3}
   m_PrefabInstance: {fileID: 335507855207694817}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1587364191}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 87a325eaa8163684995324870cd714a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1934135611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1587364191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1b29a21836684a48b4869c66c93a6c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!4 &1934912096 stripped
@@ -1821,7 +1838,7 @@ MonoBehaviour:
   manualDebugFloorRoof: 0
   showSearchTree: 0
   unwalkableNodeDebugSize: 0.3
-  logPathResults: 1
+  logPathResults: 0
   maxNearestNodeDistance: 100
   scanOnStartup: 1
   fullGetNearestSearch: 0
@@ -1963,7 +1980,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6677611169427204116, guid: df3dca2d470b19c40951b38e0e941201, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1934135611}
   m_SourcePrefab: {fileID: 100100000, guid: df3dca2d470b19c40951b38e0e941201, type: 3}
 --- !u!1001 &2181137609481041937
 PrefabInstance:
