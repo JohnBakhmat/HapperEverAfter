@@ -244,8 +244,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 20f210379511f8e4986473f392725aca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  randomFillPercent: 47
-  width: 70
+  randomFillPercent: 43
+  width: 100
   height: 30
   seed: 
   useRandomSeed: 1
