@@ -11,7 +11,7 @@
 	"iid": "59c91540-c640-11ed-836b-ab2bfac08477",
 	"jsonVersion": "1.3.0",
 	"appBuildId": 467368,
-	"nextUid": 234,
+	"nextUid": 235,
 	"identifierStyle": "Capitalize",
 	"toc": [],
 	"worldLayout": "LinearHorizontal",
@@ -39,34 +39,6 @@
 	"customCommands": [],
 	"flags": [],
 	"defs": { "layers": [
-		{
-			"__type": "Entities",
-			"identifier": "Entities",
-			"type": "Entities",
-			"uid": 232,
-			"doc": null,
-			"gridSize": 16,
-			"guideGridWid": 0,
-			"guideGridHei": 0,
-			"displayOpacity": 1,
-			"inactiveOpacity": 0.6,
-			"hideInList": false,
-			"hideFieldsWhenInactive": true,
-			"canSelectWhenInactive": true,
-			"pxOffsetX": 0,
-			"pxOffsetY": 0,
-			"parallaxFactorX": 0,
-			"parallaxFactorY": 0,
-			"parallaxScaling": true,
-			"requiredTags": [],
-			"excludedTags": [],
-			"intGridValues": [],
-			"autoRuleGroups": [],
-			"autoSourceLayerDefUid": null,
-			"tilesetDefUid": null,
-			"tilePivotX": 0,
-			"tilePivotY": 0
-		},
 		{
 			"__type": "IntGrid",
 			"identifier": "Prototype",
@@ -1489,37 +1461,7 @@
 			"tilePivotX": 0,
 			"tilePivotY": 0
 		}
-	], "entities": [
-		{
-			"identifier": "PlayerSpawn",
-			"uid": 231,
-			"tags": [],
-			"exportToToc": false,
-			"doc": null,
-			"width": 16,
-			"height": 16,
-			"resizableX": false,
-			"resizableY": false,
-			"keepAspectRatio": false,
-			"tileOpacity": 1,
-			"fillOpacity": 0.08,
-			"lineOpacity": 0,
-			"hollow": false,
-			"color": "#63C74D",
-			"renderMode": "Tile",
-			"showName": true,
-			"tilesetId": 233,
-			"tileRenderMode": "FitInside",
-			"tileRect": { "tilesetUid": 233, "x": 272, "y": 144, "w": 16, "h": 16 },
-			"nineSliceBorders": [],
-			"maxCount": 1,
-			"limitScope": "PerLevel",
-			"limitBehavior": "MoveLastOne",
-			"pivotX": 0.5,
-			"pivotY": 0.5,
-			"fieldDefs": []
-		}
-	], "tilesets": [
+	], "entities": [], "tilesets": [
 		{
 			"__cWid": 53,
 			"__cHei": 1,
