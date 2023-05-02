@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 989
   m_ShowMode: 4
-  m_Title: Inspector
+  m_Title: Hierarchy
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 371}
   m_MaxSize: {x: 10000, y: 10000}
@@ -125,7 +125,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 50}
   m_MaxSize: {x: 32384, y: 8096}
   vertical: 1
-  controlID: 17
+  controlID: 90
 --- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -223,7 +223,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 50}
   m_MaxSize: {x: 32384, y: 8096}
   vertical: 0
-  controlID: 18
+  controlID: 91
 --- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -388,21 +388,21 @@ MonoBehaviour:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs: 
       m_LastClickedID: 0
-      m_ExpandedIDs: ccfaffffe2650000
+      m_ExpandedIDs: 98d4ffffa0d4ffff5ad6ffffcafaffffccfaffff
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: TreeThin (2)
-        m_OriginalName: TreeThin (2)
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
           y: 0
           width: 0
           height: 0
-        m_UserData: -1354
+        m_UserData: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 4
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_ClientGUIView: {fileID: 2}
       m_SearchString: 
@@ -450,7 +450,7 @@ MonoBehaviour:
       floating: 0
       collapsed: 0
       displayed: 1
-      snapOffset: {x: -156, y: -26}
+      snapOffset: {x: -166, y: -26}
       snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 3
       id: Tool Settings
@@ -913,6 +913,19 @@ MonoBehaviour:
       layout: 4
       size: {x: 0, y: 0}
       sizeOverriden: 0
+    - dockPosition: 0
+      containerId: overlay-toolbar__bottom
+      floating: 0
+      collapsed: 1
+      displayed: 1
+      snapOffset: {x: -441, y: -299}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 3
+      id: LDtkWorldDepthGUIDrawer
+      index: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverriden: 0
     m_OverlaysVisible: 1
   m_WindowGUID: 03c6d61d180f43647b900407fdc86e3f
   m_Gizmos: 1
@@ -924,9 +937,9 @@ MonoBehaviour:
   m_PlayAudio: 0
   m_AudioPlay: 0
   m_Position:
-    m_Target: {x: 17.42041, y: -0.9282731, z: 0.69979864}
+    m_Target: {x: 2.2860804, y: -1.0246671, z: 0.11800097}
     speed: 2
-    m_Value: {x: 17.42041, y: -0.9282731, z: 0.69979864}
+    m_Value: {x: 2.3348486, y: -1.4005896, z: 0.122400306}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -976,9 +989,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 12.317645
+    m_Target: 10.216171
     speed: 2
-    m_Value: 12.317645
+    m_Value: 9.77624
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1049,7 +1062,8 @@ MonoBehaviour:
     m_ShowAllHits: 0
     m_SkipHidden: 0
     m_SearchArea: 1
-    m_Folders: []
+    m_Folders:
+    - Assets/Level
     m_Globs: []
     m_OriginalText: 
     m_ImportLogFlags: 0
@@ -1064,7 +1078,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 2c7f0000
     m_LastClickedID: 32556
-    m_ExpandedIDs: 0000000076660000a4660000da660000886700008a6700008c6700008e67000090670000926700009467000096670000
+    m_ExpandedIDs: 000000009a6800009c6800009e680000a0680000a2680000a4680000a6680000a8680000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1092,7 +1106,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: ffffffff00000000766600008c660000a4660000da660000886700008e670000906700009267000094670000d6670000da670000ea6700008c6c0000087200000a720000
+    m_ExpandedIDs: ffffffff000000009a6800009c6800009e680000a0680000a2680000a4680000a6680000a8680000f0680000fc680000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
