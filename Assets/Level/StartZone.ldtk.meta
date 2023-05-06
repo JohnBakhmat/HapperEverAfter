@@ -11,21 +11,25 @@ ScriptedImporter:
   _reimportOnDependencyChange: 1
   _jsonFile: {fileID: -164016180542632921, guid: 7653afc309af0674091eb39a10257e32, type: 3}
   _pixelsPerUnit: 16
-  _atlas: {instanceID: 0}
+  _atlas: {fileID: 4343727234628468602, guid: ce5c77f7e3ded6643998a078d17cba25, type: 2}
   _customLevelPrefab: {instanceID: 0}
   _deparentInRuntime: 0
   _intGridValueColorsVisible: 0
   _useCompositeCollider: 1
-  _createBackgroundColor: 1
+  _createBackgroundColor: 0
   _createLevelBoundsTrigger: 0
   _intGridValues:
   - _key: Prototype_1
-    _asset: {instanceID: 0}
+    _asset: {fileID: 11400000, guid: cfc2ad1db77ce1a41b2c5f04f8f6247b, type: 2}
   - _key: Prototype_2
     _asset: {instanceID: 0}
-  _entities:
-  - _key: Entity
+  - _key: Prototype_3
+    _asset: {fileID: 11400000, guid: cfc2ad1db77ce1a41b2c5f04f8f6247b, type: 2}
+  - _key: Prototype_4
     _asset: {instanceID: 0}
-  _enumGenerate: 0
+  _entities:
+  - _key: Portal
+    _asset: {fileID: 6016633658573500399, guid: d8cb8ef096a596b46990d14d878d3842, type: 3}
+  _enumGenerate: 1
   _enumPath: 
   _enumNamespace: 

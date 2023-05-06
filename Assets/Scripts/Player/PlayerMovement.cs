@@ -28,10 +28,7 @@ public class PlayerMovement : MonoBehaviour
         {
             dash = true;
         }
-
     }
-
-
 
     void FixedUpdate()
     {
@@ -41,6 +38,5 @@ public class PlayerMovement : MonoBehaviour
         dash = false;
         jump = false;
         crouch = false;
-
     }
 }
