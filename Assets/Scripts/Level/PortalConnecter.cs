@@ -1,18 +1,31 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
+using System.Linq;
 
 public class PortalConnecter : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    public void PortalConnectionPhase()
     {
-        
-    }
+        var portals = GameObject.FindGameObjectsWithTag("Portal").ToList().Shuffle();
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        portals.ForEach(portal =>
+        {
+            var identity = portal.GetComponent<EntityIdentity>();
+            var roomId = identity.RoomId;
+
+            var target = portals
+                .Where(p => p.GetComponent<Portal>().IsConnected == false)
+                .Where(p => p.GetComponent<EntityIdentity>().RoomId != roomId)
+                .Where(p => p != portal)
+                .FirstOrDefault();
+
+            if (target != null)
+            {
+                var portalComponent = portal.GetComponent<Portal>();
+                var targetComponent = target.GetComponent<Portal>();
+
+                portalComponent.Connect(targetComponent);
+                targetComponent.Connect(portalComponent);
+            }
+        });
     }
 }
