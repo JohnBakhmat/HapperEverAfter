@@ -13,8 +13,7 @@
 /// </summary>
 public enum Blocks
 {
-    Rect,
-    SlopeLeft
+    
 }
 
 /// <summary>
