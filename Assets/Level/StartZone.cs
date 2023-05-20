@@ -23,3 +23,14 @@ public enum EntityTypes
 {
     Portal
 }
+
+/// <summary>
+/// LDtk Enum for StartZone
+/// </summary>
+public enum Directions
+{
+    Up,
+    Down,
+    Left,
+    Right
+}

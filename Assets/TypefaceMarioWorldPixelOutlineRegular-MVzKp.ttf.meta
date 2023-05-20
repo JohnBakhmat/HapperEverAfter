@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 4e9d8b85ee7e77d4ba95a04a1ee78248
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Typeface Mario World Pixel Outline
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 63ff779da7e4fe14e98794cdb7737fee, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
