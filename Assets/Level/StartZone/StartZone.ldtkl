@@ -5,7 +5,7 @@
 		"doc": "https://ldtk.io/json",
 		"schema": "https://ldtk.io/files/JSON_SCHEMA.json",
 		"appAuthor": "Sebastien 'deepnight' Benard",
-		"appVersion": "1.3.2",
+		"appVersion": "1.3.3",
 		"url": "https://ldtk.io"
 	},
 	"identifier": "StartZone",
@@ -890,34 +890,6 @@
 			"gridTiles": [],
 			"entityInstances": [
 				{
-					"__identifier": "Portal",
-					"__grid": [70,19],
-					"__pivot": [0.5,1],
-					"__tags": [],
-					"__tile": null,
-					"__smartColor": "#2F7ABE",
-					"iid": "b60600b0-ed50-11ed-bae8-c925518fd8d6",
-					"width": 16,
-					"height": 32,
-					"defUid": 275,
-					"px": [1128,320],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
-				},
-				{
-					"__identifier": "Portal",
-					"__grid": [12,13],
-					"__pivot": [0.5,1],
-					"__tags": [],
-					"__tile": null,
-					"__smartColor": "#2F7ABE",
-					"iid": "f4b388f0-ed50-11ed-bae8-db89f51dd47a",
-					"width": 16,
-					"height": 32,
-					"defUid": 275,
-					"px": [200,224],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
-				},
-				{
 					"__identifier": "Finish",
 					"__grid": [28,13],
 					"__pivot": [0.5,1],
@@ -930,6 +902,34 @@
 					"defUid": 606,
 					"px": [456,224],
 					"fieldInstances": []
+				},
+				{
+					"__identifier": "Portal",
+					"__grid": [12,12],
+					"__pivot": [0.5,0.5],
+					"__tags": [],
+					"__tile": null,
+					"__smartColor": "#2F7ABE",
+					"iid": "5e435b90-ed50-11ed-a991-99c89b161418",
+					"width": 16,
+					"height": 32,
+					"defUid": 275,
+					"px": [200,200],
+					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+				},
+				{
+					"__identifier": "Portal",
+					"__grid": [70,18],
+					"__pivot": [0.5,0.5],
+					"__tags": [],
+					"__tile": null,
+					"__smartColor": "#2F7ABE",
+					"iid": "612d3510-ed50-11ed-a991-5b71438ac6cb",
+					"width": 16,
+					"height": 32,
+					"defUid": 275,
+					"px": [1128,296],
+					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
 				}
 			]
 		}

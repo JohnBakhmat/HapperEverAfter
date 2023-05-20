@@ -5,7 +5,7 @@
 		"doc": "https://ldtk.io/json",
 		"schema": "https://ldtk.io/files/JSON_SCHEMA.json",
 		"appAuthor": "Sebastien 'deepnight' Benard",
-		"appVersion": "1.3.2",
+		"appVersion": "1.3.3",
 		"url": "https://ldtk.io"
 	},
 	"identifier": "Level_1",
@@ -150,16 +150,16 @@
 				},
 				{
 					"__identifier": "Portal",
-					"__grid": [2,10],
-					"__pivot": [0.5,1],
+					"__grid": [2,9],
+					"__pivot": [0.5,0.5],
 					"__tags": [],
 					"__tile": null,
 					"__smartColor": "#2F7ABE",
-					"iid": "d7f69470-ed50-11ed-bae8-5dc22492f80c",
+					"iid": "8607de80-ed50-11ed-a991-5fa833daaccc",
 					"width": 16,
 					"height": 32,
 					"defUid": 275,
-					"px": [40,176],
+					"px": [40,152],
 					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
 				}
 			]
