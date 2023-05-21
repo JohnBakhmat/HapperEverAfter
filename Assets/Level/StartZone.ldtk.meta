@@ -1,0 +1,45 @@
+fileFormatVersion: 2
+guid: 7653afc309af0674091eb39a10257e32
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: aaa16bfc62c086f4fb45da87b6acf9b1, type: 3}
+  _reimportOnDependencyChange: 1
+  _jsonFile: {fileID: -164016180542632921, guid: 7653afc309af0674091eb39a10257e32, type: 3}
+  _pixelsPerUnit: 16
+  _atlas: {fileID: 4343727234628468602, guid: ce5c77f7e3ded6643998a078d17cba25, type: 2}
+  _customLevelPrefab: {instanceID: 0}
+  _deparentInRuntime: 0
+  _intGridValueColorsVisible: 0
+  _useCompositeCollider: 1
+  _createBackgroundColor: 0
+  _createLevelBoundsTrigger: 0
+  _intGridValues:
+  - _key: Prototype_1
+    _asset: {fileID: 11400000, guid: cfc2ad1db77ce1a41b2c5f04f8f6247b, type: 2}
+  - _key: Prototype_2
+    _asset: {instanceID: 0}
+  - _key: Prototype_3
+    _asset: {fileID: 11400000, guid: cfc2ad1db77ce1a41b2c5f04f8f6247b, type: 2}
+  - _key: Prototype_4
+    _asset: {instanceID: 0}
+  - _key: Prototype_5
+    _asset: {instanceID: 0}
+  _entities:
+  - _key: Portal
+    _asset: {fileID: 6016633658573500399, guid: d8cb8ef096a596b46990d14d878d3842, type: 3}
+  - _key: JumpPad
+    _asset: {instanceID: 0}
+  - _key: Spikes
+    _asset: {instanceID: 0}
+  - _key: Item_Spawner
+    _asset: {instanceID: 0}
+  - _key: Finish
+    _asset: {instanceID: 0}
+  _enumGenerate: 1
+  _enumPath: 
+  _enumNamespace: 

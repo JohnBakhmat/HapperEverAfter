@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public static class Extensions
 {
@@ -10,6 +11,18 @@ public static class Extensions
     public static void Interact(this RaycastHit2D hit, PlayerInteraction caller)
     {
         hit.transform.GetComponent<Interactable>().Interact(caller);
+    }
 
+    public static List<T> Shuffle<T>(this List<T> list)
+    {
+        var rng = new System.Random();
+        var n = list.Count;
+        while (n > 1)
+        {
+            n--;
+            var k = rng.Next(n + 1);
+            (list[k], list[n]) = (list[n], list[k]);
+        }
+        return list;
     }
 }

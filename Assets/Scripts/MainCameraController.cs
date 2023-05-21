@@ -1,10 +1,12 @@
+using System;
 using UnityEngine;
 
+[Obsolete ("Using virtual camera instead")]
 public class MainCameraController : MonoBehaviour
 {
-    [SerializeField] Transform player;
-    [SerializeField] float smoothness;
-    [SerializeField] Vector3 offset;
+    [SerializeField] private Transform player;
+    [SerializeField] private float smoothness;
+    [SerializeField] private Vector3 offset;
 
     public void MoveTo(Vector3 position)
     {
@@ -19,12 +21,12 @@ public class MainCameraController : MonoBehaviour
     }
 
 
-    void Start()
+    private void Start()
     {
         TeleportTo(player.position);
     }
 
-    void Update()
+    private void Update()
     {
         MoveTo(player.position);
     }

@@ -2,11 +2,18 @@ using UnityEngine;
 
 public class PlayerShadow : MonoBehaviour
 {
-    [SerializeField] private Shadow shadow;
-    [SerializeField] private LayerMask groundLayerMask;
-    [SerializeField] private float maxWidth = 1.5f;
-    [SerializeField] private PlayerInteraction player;
-    // Update is called once per frame
+    [SerializeField]
+    private Shadow shadow;
+
+    [SerializeField]
+    private LayerMask groundLayerMask;
+
+    [SerializeField]
+    private float maxWidth = 1.5f;
+
+    [SerializeField]
+    private PlayerInteraction player;
+
     void Update()
     {
         if (!player.IsHidden)
@@ -21,7 +28,12 @@ public class PlayerShadow : MonoBehaviour
         var vectorLeft30Deg = Quaternion.Euler(0, 0, 30) * Vector2.down;
         var vectorRight30Deg = Quaternion.Euler(0, 0, -30) * Vector2.down;
         var leftRay = Physics2D.Raycast(transform.position, vectorLeft30Deg, 100, groundLayerMask);
-        var rightRay = Physics2D.Raycast(transform.position, vectorRight30Deg, 100, groundLayerMask);
+        var rightRay = Physics2D.Raycast(
+            transform.position,
+            vectorRight30Deg,
+            100,
+            groundLayerMask
+        );
 
         if (ray.collider)
         {
@@ -29,19 +41,17 @@ public class PlayerShadow : MonoBehaviour
             var leftHit = leftRay.point;
             var rightHit = rightRay.point;
 
-
-
             var distance = Vector2.Distance(transform.position, centerHit);
             var width = maxWidth / distance;
 
             shadow.SetActive(width > 0.5f);
-
 
             shadow.transform.localScale = new Vector3(width, 1, 1);
             shadow.transform.position = ray.point;
             shadow.transform.rotation = GetRotation(leftHit, centerHit, rightHit);
         }
     }
+
     public void SetActive(bool value)
     {
         shadow.SetActive(value);
@@ -54,7 +64,8 @@ public class PlayerShadow : MonoBehaviour
             return Quaternion.Euler(0, 0, 0);
         }
 
-        Vector2 leftHit, rightHit;
+        Vector2 leftHit,
+            rightHit;
 
         if (right.y < center.y)
         {
@@ -73,6 +84,5 @@ public class PlayerShadow : MonoBehaviour
         var angle = Mathf.Atan(oposite / adjacent) * Mathf.Rad2Deg;
 
         return Quaternion.Euler(0, 0, angle);
-
     }
 }
