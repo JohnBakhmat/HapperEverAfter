@@ -1,27 +1,31 @@
-using UnityEngine;
 using TMPro;
 
-public class DeathScreen : MonoBehaviour
-{
-    [SerializeField] private TextMeshProUGUI deathText;
+using UnityEngine;
 
-    public void Trigger(string killer)
+namespace UI {
+    public class DeathScreen : MonoBehaviour
     {
-        deathText.text = killer;
-        this.gameObject.SetActive(true);
-    }
+        [SerializeField] private TextMeshProUGUI deathText;
+
+        public void Trigger(string killer)
+        {
+            deathText.text = killer;
+            gameObject.SetActive(true);
+        }
 
 
-    public void Restart()
-    {
-        this.gameObject.SetActive(false);
+        public void Restart()
+        {
+            gameObject.SetActive(false);
 
 
-        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
-    }
+            UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+        }
 
-    public void GoToMainMenu()
-    {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("Main Menu");
+        public void GoToMainMenu()
+        {
+            Debug.Log("Go to main menu");
+            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Start");
+        }
     }
 }

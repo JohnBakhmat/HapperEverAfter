@@ -25,5 +25,6 @@ namespace Player {
             Time.timeScale = 0f;
             pauseScreen.gameObject.SetActive(true);
         }
+        
     }
 }

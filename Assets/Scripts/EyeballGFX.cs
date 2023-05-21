@@ -3,12 +3,12 @@ using Enemy.Eyeball;
 using Pathfinding;
 using UnityEngine;
 
-public class EyeballGFX : MonoBehaviour
+public class EyeballGfx : MonoBehaviour
 {
     public AIPath aiPath;
     public EyeballDetection eyeballDetection;
 
-    void Update()
+    private void Update()
     {
         if (aiPath.desiredVelocity.x >= 0.01f)
         {
