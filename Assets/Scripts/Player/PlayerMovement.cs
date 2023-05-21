@@ -5,12 +5,12 @@ public class PlayerMovement : MonoBehaviour
     public PlayerController controller;
     public float runSpeed = 40f;
 
-    float horizontalInput = 0f;
-    bool jump = false;
-    bool crouch = false;
-    bool dash = false;
+    private float horizontalInput;
+    private bool jump;
+    private bool crouch;
+    private bool dash;
 
-    void Update()
+    private void Update()
     {
         horizontalInput = Input.GetAxisRaw("Horizontal") * runSpeed;
 
@@ -30,7 +30,7 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    void FixedUpdate()
+    private void FixedUpdate()
     {
         controller.Move(horizontalInput * Time.fixedDeltaTime, crouch, jump);
         controller.Dash(dash);
