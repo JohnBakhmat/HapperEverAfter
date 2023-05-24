@@ -33,7 +33,7 @@ public class PlayerInteraction : MonoBehaviour
         Physics2D.BoxCastNonAlloc(transform.position, boxSize, 0, Vector2.zero, hits);
         if (hits.Length > 0)
         {
-            var interactable = hits.FirstOrDefault(hit => hit.IsInteractable());
+            var interactable = hits.FirstOrDefault(hit => hit && hit.IsInteractable());
             if (interactable)
             {
                 // changable in extensions
