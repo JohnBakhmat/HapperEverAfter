@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using UnityEngine;
 using System.Linq;
 
@@ -29,23 +28,18 @@ public class PlayerInteraction : MonoBehaviour
     }
 
 
-
-    private List<Interactable> interactables = new List<Interactable>();
-
-    void TryInteract()
-    {
-        var hits = Physics2D.BoxCastAll(transform.position, boxSize, 0, Vector2.zero);
-
-
+    void TryInteract() {
+        var hits = new RaycastHit2D[10];
+        Physics2D.BoxCastNonAlloc(transform.position, boxSize, 0, Vector2.zero, hits);
         if (hits.Length > 0)
         {
-            var interactable = hits.Where(hit => hit.IsInteractable()).FirstOrDefault();
+            var interactable = hits.FirstOrDefault(hit => hit.IsInteractable());
             if (interactable)
             {
+                // changable in extensions
                 interactable.Interact(this);
             }
         }
-
     }
 
     public void Hide(Hideable where)

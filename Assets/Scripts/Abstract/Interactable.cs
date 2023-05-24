@@ -2,11 +2,18 @@ using UnityEngine;
 
 public abstract class Interactable : MonoBehaviour
 {
-    public abstract void Interact(PlayerInteraction caller);
-
-
+    [SerializeField] protected bool blockInteraction;
+    protected abstract void Interact(PlayerInteraction caller);
+    
+    public void TryInteract(PlayerInteraction caller)
+    {
+        if(blockInteraction) return;
+        Interact(caller);
+    }
+    
     protected void OnTriggerEnter2D(Collider2D collider)
     {
+        if(blockInteraction) return;
         if (collider.CompareTag("Player"))
         {
             collider.GetComponent<PlayerInteraction>().ShowInteractionIcon();
@@ -15,6 +22,7 @@ public abstract class Interactable : MonoBehaviour
 
     protected void OnTriggerExit2D(Collider2D collider)
     {
+        if(blockInteraction) return;
         if (collider.CompareTag("Player"))
         {
             collider.GetComponent<PlayerInteraction>().HideInteractionIcon();

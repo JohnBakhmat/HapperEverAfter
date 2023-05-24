@@ -9,7 +9,7 @@ public abstract class Item : Interactable
 
     public bool CanUse { get => canUse; }
 
-    public override void Interact(PlayerInteraction caller)
+    protected override void Interact(PlayerInteraction caller)
     {
         var inv = caller.GetComponent<PlayerInventory>();
         if (inv.IsFull) return;

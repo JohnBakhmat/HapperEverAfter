@@ -5,12 +5,12 @@ public static class Extensions
 {
     public static bool IsInteractable(this RaycastHit2D hit)
     {
-        return hit.transform.GetComponent<Interactable>();
+        return hit.transform.TryGetComponent<Interactable>(out _);
     }
 
     public static void Interact(this RaycastHit2D hit, PlayerInteraction caller)
     {
-        hit.transform.GetComponent<Interactable>().Interact(caller);
+        hit.transform.GetComponent<Interactable>().TryInteract(caller);
     }
 
     public static List<T> Shuffle<T>(this List<T> list)

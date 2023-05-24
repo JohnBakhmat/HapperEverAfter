@@ -10,7 +10,7 @@ public class Portal : Interactable
 
     bool _isConnected = false;
 
-    public override void Interact(PlayerInteraction caller)
+    protected override void Interact(PlayerInteraction caller)
     {
         caller.transform.position = target.transform.position;
         onEnterEffectAnimator.SetBool("IsActive", true);

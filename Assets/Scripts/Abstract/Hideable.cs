@@ -17,7 +17,7 @@ public class Hideable : Interactable
     }
 
 
-    public override void Interact(PlayerInteraction caller)
+    protected override void Interact(PlayerInteraction caller)
     {
         if (!isPlayerInside)
         {
