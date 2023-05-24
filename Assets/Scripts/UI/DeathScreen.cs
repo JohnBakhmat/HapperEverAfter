@@ -2,6 +2,8 @@ using TMPro;
 
 using UnityEngine;
 
+using static UnityEngine.SceneManagement.SceneManager;
+
 namespace UI {
     public class DeathScreen : MonoBehaviour
     {
@@ -17,15 +19,14 @@ namespace UI {
         public void Restart()
         {
             gameObject.SetActive(false);
-
-
-            UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+            var currentScene = GetActiveScene();
+            LoadScene(currentScene.name);
         }
 
         public void GoToMainMenu()
         {
             Debug.Log("Go to main menu");
-            UnityEngine.SceneManagement.SceneManager.LoadScene("Scenes/Start");
+            LoadScene("Scenes/Start");
         }
     }
 }
