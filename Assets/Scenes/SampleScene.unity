@@ -3311,6 +3311,18 @@ PrefabInstance:
       propertyPath: stealth
       value: 
       objectReference: {fileID: 8979277326958735202}
+    - target: {fileID: 5875685612752433291, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
+      propertyPath: stealth
+      value: 
+      objectReference: {fileID: 8979277326958735202}
+    - target: {fileID: 5875685612752433291, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
+      propertyPath: moveSpeed
+      value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 5875685612752433291, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
+      propertyPath: sprintSpeedModifier
+      value: 1.75
+      objectReference: {fileID: 0}
     - target: {fileID: 6841830872143377306, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
       propertyPath: m_RootOrder
       value: 8

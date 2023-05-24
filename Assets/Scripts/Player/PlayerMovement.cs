@@ -1,54 +1,59 @@
 using UnityEngine;
 
-public class PlayerMovement : MonoBehaviour
-{
-    public PlayerController controller;
-    public float sprintSpeedModifier = 1.25f;
-    public float moveSpeed = 40f;
-    
-    private float horizontalInput;
-    private bool jump;
-    private bool crouch;
-    private bool dash;
-    private bool sprint;
-
-    private void Update()
+namespace Player {
+    public class PlayerMovement : MonoBehaviour
     {
-        horizontalInput = Input.GetAxisRaw("Horizontal") * moveSpeed;
+        public PlayerController controller;
+        public PlayerStealth stealth;
+        public float sprintSpeedModifier = 1.25f;
+        public float moveSpeed = 40f;
+    
+        private float horizontalInput;
+        private bool jump;
+        private bool crouch;
+        private bool dash;
+        private bool sprint;
 
-        if (Input.GetButtonDown("Jump")) {
-            jump = true;
-        }
-
-        if (Input.GetButtonDown("Dash")) {
-            dash = true;
-        }
-
-        if (Input.GetButtonDown("Crouch")) {
-            crouch = true;
-        }
-        else if (Input.GetButtonUp("Crouch")) {
-            crouch = false;
-        }
-        
-        if (Input.GetButtonDown("Sprint"))
+        private void Update()
         {
-            sprint = true;
-        }
-        else if (Input.GetButtonUp("Sprint"))
-        {
-            sprint = false;
-        }
-    }
+            horizontalInput = Input.GetAxisRaw("Horizontal") * moveSpeed;
 
-    private void FixedUpdate() {
-        var speed = horizontalInput * Time.fixedDeltaTime;
-        if(sprint) speed *= sprintSpeedModifier;
+            if (Input.GetButtonDown("Jump")) {
+                jump = true;
+            }
+
+            if (Input.GetButtonDown("Dash")) {
+                dash = true;
+            }
+
+            if (Input.GetButtonDown("Crouch")) {
+                crouch = true;
+            }
+            else if (Input.GetButtonUp("Crouch")) {
+                crouch = false;
+            }
         
-        controller.Move(speed, crouch, jump);
-        controller.Dash(dash);
+            if (Input.GetButtonDown("Sprint"))
+            {
+                sprint = true;
+            }
+            else if (Input.GetButtonUp("Sprint"))
+            {
+                sprint = false;
+            }
+        }
 
-        dash = false;
-        jump = false;
+        private void FixedUpdate() {
+            var speed = horizontalInput * Time.fixedDeltaTime;
+            if(sprint) speed *= sprintSpeedModifier;
+        
+            controller.Move(speed, crouch, jump);
+            controller.Dash(dash);
+
+            stealth.IsLoud = jump || dash || sprint;
+
+            dash = false;
+            jump = false;
+        }
     }
 }
