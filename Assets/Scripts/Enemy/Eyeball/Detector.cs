@@ -21,6 +21,8 @@ namespace Enemy.Eyeball {
         private void UpdateUI() {
             dUI.SetDetectionProgress(dAmount / dMax);
         }
+        
+        protected bool IsDetectable(PlayerInteraction player) => !player.IsHidden;
 
         protected void AddDetectionProgress(float amount) {
             if(dAmount < dMax) dAmount += amount;
@@ -30,6 +32,7 @@ namespace Enemy.Eyeball {
             dAmount -= amount * dLoss;
             if (dAmount < dMin) dAmount = dMin;
         }
+        
 
         protected abstract void Detect();
     }

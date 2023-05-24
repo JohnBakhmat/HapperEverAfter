@@ -24,8 +24,11 @@ namespace Enemy.Eyeball {
                 var hit = Physics2D.Raycast(transform.position, direction, rayDistance);
                 // Debug.DrawRay(transform.position, direction.normalized * rayDistance, Color.green);
                 // list.Add(detectionPower);
-                if (hit.collider && hit.collider.gameObject.CompareTag("Player")){
-                        AddDetectionProgress(detectionPower);
+                if (hit.collider 
+                    && hit.collider.gameObject.CompareTag("Player")
+                    && IsDetectable(hit.collider.gameObject.GetComponent<PlayerInteraction>())
+                   ){
+                    AddDetectionProgress(detectionPower);
                 }
                 angle += rayAngle / rayCount;
             }

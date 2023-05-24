@@ -1,6 +1,8 @@
 using UnityEngine;
 using System.Linq;
 
+using Abstract;
+
 public class PlayerInteraction : MonoBehaviour
 {
 
@@ -13,9 +15,9 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private Rigidbody2D rb;
 
 
-    private bool isHidden;
+    [SerializeField] private bool isHidden;
 
-    public bool IsHidden { get => isHidden; }
+    public bool IsHidden => isHidden;
 
     public void HideInteractionIcon()
     {
@@ -28,7 +30,7 @@ public class PlayerInteraction : MonoBehaviour
     }
 
 
-    void TryInteract() {
+    private void TryInteract() {
         var hits = new RaycastHit2D[10];
         Physics2D.BoxCastNonAlloc(transform.position, boxSize, 0, Vector2.zero, hits);
         if (hits.Length > 0)
@@ -48,15 +50,12 @@ public class PlayerInteraction : MonoBehaviour
         playerMovement.enabled = false;
         spriteRenderer.enabled = false;
         shadow.SetActive(false);
-
         rb.velocity = new Vector2(0, 0);
-
-        var curPos = transform.position;
         var targetPos = where.transform.position;
-        transform.position = new Vector3(targetPos.x, curPos.y, targetPos.z);
+        transform.position = new Vector3(targetPos.x, transform.position.y, targetPos.z);
     }
 
-    public void UnHide(Hideable where)
+    public void UnHide()
     {
         isHidden = false;
         playerMovement.enabled = true;

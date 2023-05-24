@@ -1,37 +1,38 @@
 using UnityEngine;
 
-public class Hideable : Interactable
-{
-
-    [SerializeField] Sprite hiddenSprite;
-    [SerializeField] Sprite defaultSprite;
-    [SerializeField] SpriteRenderer sr;
-    private bool isPlayerInside;
-
-    void Start()
+namespace Abstract {
+    public class Hideable : Interactable
     {
-        if (!sr)
-        {
-            sr = this.GetComponent<SpriteRenderer>();
-        }
-    }
 
+        [SerializeField] private Sprite hiddenSprite;
+        [SerializeField] private Sprite defaultSprite;
+        [SerializeField] private SpriteRenderer sr;
+        private bool isPlayerInside;
 
-    protected override void Interact(PlayerInteraction caller)
-    {
-        if (!isPlayerInside)
+        private void Start()
         {
-            caller.Hide(this);
-            sr.sprite = hiddenSprite;
-
-        }
-        else
-        {
-            caller.UnHide(this);
-            sr.sprite = defaultSprite;
+            if (!sr)
+            {
+                sr = this.GetComponent<SpriteRenderer>();
+            }
         }
 
 
-        isPlayerInside = !isPlayerInside;
+        protected override void Interact(PlayerInteraction caller)
+        {
+            if (!isPlayerInside)
+            {
+                caller.Hide(this);
+                sr.sprite = hiddenSprite;
+            }
+            else
+            {
+                caller.UnHide();
+                sr.sprite = defaultSprite;
+            }
+
+
+            isPlayerInside = !isPlayerInside;
+        }
     }
 }
