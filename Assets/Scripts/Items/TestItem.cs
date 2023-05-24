@@ -1,10 +1,14 @@
+using Player;
+
 using UnityEngine;
 
-public class TestItem : Item
-{
-    protected override void Action(PlayerInventory player)
+namespace Items {
+    public class TestItem : Item
     {
-        Debug.Log("Using TestItem");
+        protected override void Action(PlayerInventory player)
+        {
+            Debug.Log("Using TestItem");
+        }
     }
 }
 

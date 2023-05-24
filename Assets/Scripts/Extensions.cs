@@ -1,6 +1,10 @@
 using UnityEngine;
 using System.Collections.Generic;
 
+using Abstract;
+
+using Player;
+
 public static class Extensions
 {
     public static bool IsInteractable(this RaycastHit2D hit)

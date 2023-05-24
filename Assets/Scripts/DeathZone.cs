@@ -1,3 +1,5 @@
+using Player;
+
 using UnityEngine;
 
 public class DeathZone : MonoBehaviour

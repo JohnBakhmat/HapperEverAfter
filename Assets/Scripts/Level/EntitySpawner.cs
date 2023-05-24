@@ -1,51 +1,55 @@
-using UnityEngine;
 using System.Linq;
+
 using LDtkUnity;
+
+using UnityEngine;
 using UnityEngine.Events;
 
-public class EntitySpawner : MonoBehaviour
-{
-    [SerializeField]
-    private GameObject entitiesParent;
-
-    [SerializeField]
-    private SerializableDictionary<EntityType, GameObject> prefabs;
-
-    // A variable to hold function that will be called when the level is loaded
-    public UnityEvent OnPhaseComplete;
-
-    void Start()
+namespace Level {
+    public class EntitySpawner : MonoBehaviour
     {
-        var entities = entitiesParent.transform.GetComponentsInChildren<Transform>().ToList();
-        entities.Remove(entitiesParent.transform);
+        [SerializeField]
+        private GameObject entitiesParent;
 
-        var roomId = entitiesParent.GetComponentInParent<LDtkComponentLevel>().Identifier;
+        [SerializeField]
+        private SerializableDictionary<EntityType, GameObject> prefabs;
 
-        var i = 0;
-        entities.ForEach(entity =>
+        // A variable to hold function that will be called when the level is loaded
+        public UnityEvent OnPhaseComplete;
+
+        void Start()
         {
-            i++;
-            var fields = entity.gameObject.GetComponent<LDtkFields>();
-            var entity_type = fields.GetEnum<EntityType>("EntityType");
-            var instance = SpawnPrefab(prefabs[entity_type], entity.transform.position);
+            var entities = entitiesParent.transform.GetComponentsInChildren<Transform>().ToList();
+            entities.Remove(entitiesParent.transform);
 
-            var identity = instance.AddComponent<EntityIdentity>();
+            var roomId = entitiesParent.GetComponentInParent<LDtkComponentLevel>().Identifier;
 
-            identity.Setup(entity_type, i != 2 ? roomId : "Room2");
+            var i = 0;
+            entities.ForEach(entity =>
+            {
+                i++;
+                var fields = entity.gameObject.GetComponent<LDtkFields>();
+                var entity_type = fields.GetEnum<EntityType>("EntityType");
+                var instance = SpawnPrefab(prefabs[entity_type], entity.transform.position);
 
-            Destroy(entity.gameObject);
-        });
+                var identity = instance.AddComponent<EntityIdentity>();
 
-        if (OnPhaseComplete != null)
-        {
-            OnPhaseComplete.Invoke();
+                identity.Setup(entity_type, i != 2 ? roomId : "Room2");
+
+                Destroy(entity.gameObject);
+            });
+
+            if (OnPhaseComplete != null)
+            {
+                OnPhaseComplete.Invoke();
+            }
         }
-    }
 
-    GameObject SpawnPrefab(GameObject prefab, Vector3 position)
-    {
-        var instance = Instantiate(prefab, position, Quaternion.identity, entitiesParent.transform);
-        instance.name = prefab.name + " " + position.ToString();
-        return instance;
+        GameObject SpawnPrefab(GameObject prefab, Vector3 position)
+        {
+            var instance = Instantiate(prefab, position, Quaternion.identity, entitiesParent.transform);
+            instance.name = prefab.name + " " + position.ToString();
+            return instance;
+        }
     }
 }

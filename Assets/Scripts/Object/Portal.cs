@@ -1,29 +1,35 @@
+using Abstract;
+
+using Player;
+
 using UnityEngine;
 
-public class Portal : Interactable
-{
-    [SerializeField]
-    Portal target;
-
-    [SerializeField]
-    Animator onEnterEffectAnimator;
-
-    bool _isConnected = false;
-
-    protected override void Interact(PlayerInteraction caller)
+namespace Object {
+    public class Portal : Interactable
     {
-        caller.transform.position = target.transform.position;
-        onEnterEffectAnimator.SetBool("IsActive", true);
-    }
+        [SerializeField]
+        Portal target;
 
-    public bool IsConnected => _isConnected;
+        [SerializeField]
+        Animator onEnterEffectAnimator;
 
-    public void Connect(Portal target)
-    {
-        if (IsConnected)
-            return;
+        bool _isConnected = false;
 
-        this.target = target;
-        _isConnected = true;
+        protected override void Interact(PlayerInteraction caller)
+        {
+            caller.transform.position = target.transform.position;
+            onEnterEffectAnimator.SetBool("IsActive", true);
+        }
+
+        public bool IsConnected => _isConnected;
+
+        public void Connect(Portal target)
+        {
+            if (IsConnected)
+                return;
+
+            this.target = target;
+            _isConnected = true;
+        }
     }
 }

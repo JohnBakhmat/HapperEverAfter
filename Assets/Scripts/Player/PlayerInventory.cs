@@ -1,23 +1,28 @@
-using UnityEngine;
 using System.Collections.Generic;
 
-public class PlayerInventory : MonoBehaviour
-{
-    [Range(0, 10)]
-    [SerializeField] private int size;
-    [SerializeField] private int itemsInside;
-    [SerializeField] private GameObject invGameObject;
-    public bool IsFull { get => items.Count >= size; }
-    public bool IsEmpty { get => items.Count == 0; }
+using Items;
 
-    public List<Item> items = new List<Item>();
+using UnityEngine;
 
-    public void PickUp(Item item)
+namespace Player {
+    public class PlayerInventory : MonoBehaviour
     {
-        if (IsFull) return;
+        [Range(0, 10)]
+        [SerializeField] private int size;
+        [SerializeField] private int itemsInside;
+        [SerializeField] private GameObject invGameObject;
+        public bool IsFull { get => items.Count >= size; }
+        public bool IsEmpty { get => items.Count == 0; }
 
-        items.Add(item);
-        itemsInside = items.Count;
-        item.transform.parent = invGameObject.transform;
+        public List<Item> items = new List<Item>();
+
+        public void PickUp(Item item)
+        {
+            if (IsFull) return;
+
+            items.Add(item);
+            itemsInside = items.Count;
+            item.transform.parent = invGameObject.transform;
+        }
     }
 }

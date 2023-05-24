@@ -1,10 +1,12 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class MenuController : MonoBehaviour
-{
-    public void OnPlay()
+namespace UI {
+    public class MenuController : MonoBehaviour
     {
-        SceneManager.LoadScene("Level");
+        public void OnPlay()
+        {
+            SceneManager.LoadScene("Level");
+        }
     }
 }

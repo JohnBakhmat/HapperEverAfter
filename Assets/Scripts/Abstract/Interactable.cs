@@ -1,31 +1,35 @@
+using Player;
+
 using UnityEngine;
 
-public abstract class Interactable : MonoBehaviour
-{
-    [SerializeField] protected bool blockInteraction;
-    protected abstract void Interact(PlayerInteraction caller);
-    
-    public void TryInteract(PlayerInteraction caller)
+namespace Abstract {
+    public abstract class Interactable : MonoBehaviour
     {
-        if(blockInteraction) return;
-        Interact(caller);
-    }
+        [SerializeField] protected bool blockInteraction;
+        protected abstract void Interact(PlayerInteraction caller);
     
-    protected void OnTriggerEnter2D(Collider2D collider)
-    {
-        if(blockInteraction) return;
-        if (collider.CompareTag("Player"))
+        public void TryInteract(PlayerInteraction caller)
         {
-            collider.GetComponent<PlayerInteraction>().ShowInteractionIcon();
+            if(blockInteraction) return;
+            Interact(caller);
         }
-    }
-
-    protected void OnTriggerExit2D(Collider2D collider)
-    {
-        if(blockInteraction) return;
-        if (collider.CompareTag("Player"))
+    
+        protected void OnTriggerEnter2D(Collider2D collider)
         {
-            collider.GetComponent<PlayerInteraction>().HideInteractionIcon();
+            if(blockInteraction) return;
+            if (collider.CompareTag("Player"))
+            {
+                collider.GetComponent<PlayerInteraction>().ShowInteractionIcon();
+            }
+        }
+
+        protected void OnTriggerExit2D(Collider2D collider)
+        {
+            if(blockInteraction) return;
+            if (collider.CompareTag("Player"))
+            {
+                collider.GetComponent<PlayerInteraction>().HideInteractionIcon();
+            }
         }
     }
 }

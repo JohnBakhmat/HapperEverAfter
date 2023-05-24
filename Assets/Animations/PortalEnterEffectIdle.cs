@@ -1,10 +1,12 @@
 using UnityEngine;
 
-public class PortalEnterEffectIdle : StateMachineBehaviour
-{
-    // OnStateEnter is called when a transition starts and the state machine starts to evaluate this state
-    override public void OnStateEnter(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
+namespace Animations {
+    public class PortalEnterEffectIdle : StateMachineBehaviour
     {
-        animator.SetBool("IsActive", false);
+        // OnStateEnter is called when a transition starts and the state machine starts to evaluate this state
+        override public void OnStateEnter(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
+        {
+            animator.SetBool("IsActive", false);
+        }
     }
 }

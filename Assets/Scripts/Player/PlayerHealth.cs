@@ -1,9 +1,11 @@
 using UnityEngine;
 
-public class PlayerHealth : MonoBehaviour
-{
-    public void TakeDamage(float amount, GameObject source)
+namespace Player {
+    public class PlayerHealth : MonoBehaviour
     {
-        Debug.Log("Unimplemented but heres how many damage it gets: " + amount);
+        public void TakeDamage(float amount, GameObject source)
+        {
+            Debug.Log("Unimplemented but heres how many damage it gets: " + amount);
+        }
     }
 }

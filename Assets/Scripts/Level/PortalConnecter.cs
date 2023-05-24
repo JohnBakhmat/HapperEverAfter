@@ -1,31 +1,36 @@
-using UnityEngine;
 using System.Linq;
 
-public class PortalConnecter : MonoBehaviour
-{
-    public void PortalConnectionPhase()
+using Object;
+
+using UnityEngine;
+
+namespace Level {
+    public class PortalConnecter : MonoBehaviour
     {
-        var portals = GameObject.FindGameObjectsWithTag("Portal").ToList().Shuffle();
-
-        portals.ForEach(portal =>
+        public void PortalConnectionPhase()
         {
-            var identity = portal.GetComponent<EntityIdentity>();
-            var roomId = identity.RoomId;
+            var portals = GameObject.FindGameObjectsWithTag("Portal").ToList().Shuffle();
 
-            var target = portals
-                .Where(p => p.GetComponent<Portal>().IsConnected == false)
-                .Where(p => p.GetComponent<EntityIdentity>().RoomId != roomId)
-                .Where(p => p != portal)
-                .FirstOrDefault();
-
-            if (target != null)
+            portals.ForEach(portal =>
             {
-                var portalComponent = portal.GetComponent<Portal>();
-                var targetComponent = target.GetComponent<Portal>();
+                var identity = portal.GetComponent<EntityIdentity>();
+                var roomId = identity.RoomId;
 
-                portalComponent.Connect(targetComponent);
-                targetComponent.Connect(portalComponent);
-            }
-        });
+                var target = portals
+                    .Where(p => p.GetComponent<Portal>().IsConnected == false)
+                    .Where(p => p.GetComponent<EntityIdentity>().RoomId != roomId)
+                    .Where(p => p != portal)
+                    .FirstOrDefault();
+
+                if (target != null)
+                {
+                    var portalComponent = portal.GetComponent<Portal>();
+                    var targetComponent = target.GetComponent<Portal>();
+
+                    portalComponent.Connect(targetComponent);
+                    targetComponent.Connect(portalComponent);
+                }
+            });
+        }
     }
 }

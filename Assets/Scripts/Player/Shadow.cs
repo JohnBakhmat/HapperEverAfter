@@ -1,12 +1,14 @@
 using UnityEngine;
 
-public class Shadow : MonoBehaviour
-{
-
-    [SerializeField] SpriteRenderer sr;
-
-    public void SetActive(bool active)
+namespace Player {
+    public class Shadow : MonoBehaviour
     {
-        sr.enabled = active;
+
+        [SerializeField] SpriteRenderer sr;
+
+        public void SetActive(bool active)
+        {
+            sr.enabled = active;
+        }
     }
 }
