@@ -24,7 +24,7 @@ namespace Enemy.Eyeball {
                 var hitCollider = Physics2D.Raycast(transform.position, direction, rayDistance,
                     LayerMask.GetMask("Detection","Ground")
                     ).collider;
-                Debug.DrawRay(transform.position, direction.normalized * rayDistance, Color.green);
+                // Debug.DrawRay(transform.position, direction.normalized * rayDistance, Color.green);
                 // list.Add(detectionPower);
                 if (hitCollider
                     && hitCollider.gameObject.CompareTag("Player")) {
