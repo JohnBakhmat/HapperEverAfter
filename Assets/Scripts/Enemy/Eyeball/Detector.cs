@@ -1,5 +1,4 @@
 ﻿using UI;
-
 using UnityEngine;
 
 namespace Enemy.Eyeball {
@@ -22,8 +21,7 @@ namespace Enemy.Eyeball {
             dUI.SetDetectionProgress(dAmount / dMax);
         }
         
-        protected bool IsDetectable(PlayerInteraction player) => !player.IsHidden;
-
+        
         protected void AddDetectionProgress(float amount) {
             if(dAmount < dMax) dAmount += amount;
         }

@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 
+using Player;
+
 using UnityEngine;
 
 namespace Enemy.Eyeball {
@@ -28,7 +30,9 @@ namespace Enemy.Eyeball {
                 // list.Add(detectionPower);
                 if (hitCollider
                     && hitCollider.gameObject.CompareTag("Player")) {
-                    if (IsDetectable(hitCollider.gameObject.GetComponent<PlayerInteraction>()))
+
+                    var ps = hitCollider.gameObject.GetComponent<PlayerStealth>();
+                    if (!ps.IsHidden)
                     {
                         AddDetectionProgress(detectionPower);
                     }

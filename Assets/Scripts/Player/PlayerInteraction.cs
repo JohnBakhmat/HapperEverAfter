@@ -3,6 +3,8 @@ using System.Linq;
 
 using Abstract;
 
+using Player;
+
 public class PlayerInteraction : MonoBehaviour
 {
 
@@ -13,11 +15,7 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private PlayerShadow shadow;
     [SerializeField] private Rigidbody2D rb;
-
-
-    [SerializeField] private bool isHidden;
-
-    public bool IsHidden => isHidden;
+    [SerializeField] private PlayerStealth stealth;
 
     public void HideInteractionIcon()
     {
@@ -46,7 +44,7 @@ public class PlayerInteraction : MonoBehaviour
 
     public void Hide(Hideable where)
     {
-        isHidden = true;
+        stealth.IsHidden = true;
         playerMovement.enabled = false;
         spriteRenderer.enabled = false;
         shadow.SetActive(false);
@@ -57,14 +55,14 @@ public class PlayerInteraction : MonoBehaviour
 
     public void UnHide()
     {
-        isHidden = false;
+        stealth.IsHidden = false;
         playerMovement.enabled = true;
         spriteRenderer.enabled = true;
         shadow.SetActive(true);
     }
 
 
-    void Update()
+    private void Update()
     {
 
         if (Input.GetButtonDown("Interact"))
