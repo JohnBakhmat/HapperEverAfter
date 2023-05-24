@@ -3,40 +3,52 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     public PlayerController controller;
-    public float runSpeed = 40f;
-
+    public float sprintSpeedModifier = 1.25f;
+    public float moveSpeed = 40f;
+    
     private float horizontalInput;
     private bool jump;
     private bool crouch;
     private bool dash;
+    private bool sprint;
 
     private void Update()
     {
-        horizontalInput = Input.GetAxisRaw("Horizontal") * runSpeed;
+        horizontalInput = Input.GetAxisRaw("Horizontal") * moveSpeed;
 
-        if (Input.GetButtonDown("Jump"))
-        {
+        if (Input.GetButtonDown("Jump")) {
             jump = true;
         }
 
-        if (Input.GetButtonDown("Crouch"))
-        {
-            crouch = true;
+        if (Input.GetButtonDown("Dash")) {
+            dash = true;
         }
 
-        if (Input.GetButtonDown("Dash"))
+        if (Input.GetButtonDown("Crouch")) {
+            crouch = true;
+        }
+        else if (Input.GetButtonUp("Crouch")) {
+            crouch = false;
+        }
+        
+        if (Input.GetButtonDown("Sprint"))
         {
-            dash = true;
+            sprint = true;
+        }
+        else if (Input.GetButtonUp("Sprint"))
+        {
+            sprint = false;
         }
     }
 
-    private void FixedUpdate()
-    {
-        controller.Move(horizontalInput * Time.fixedDeltaTime, crouch, jump);
+    private void FixedUpdate() {
+        var speed = horizontalInput * Time.fixedDeltaTime;
+        if(sprint) speed *= sprintSpeedModifier;
+        
+        controller.Move(speed, crouch, jump);
         controller.Dash(dash);
 
         dash = false;
         jump = false;
-        crouch = false;
     }
 }

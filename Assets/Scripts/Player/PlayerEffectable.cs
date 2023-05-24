@@ -1,3 +1,5 @@
+using Effects;
+
 using UnityEngine;
 
 public class PlayerEffectable : Effectable
