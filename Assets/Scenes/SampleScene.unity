@@ -178,7 +178,7 @@ MonoBehaviour:
   m_Follow: {fileID: 1352373897391702817}
   m_Lens:
     FieldOfView: 60
-    OrthographicSize: 10.87
+    OrthographicSize: 7.37
     NearClipPlane: 0.03
     FarClipPlane: 997.4
     Dutch: 0
@@ -203,7 +203,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166672611}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 16.53, y: 7.4900002, z: -10}
+  m_LocalPosition: {x: 16.53, y: 7.49, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3479,7 +3479,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1366563166798619935, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: orthographic size
-      value: 10.87
+      value: 7.37
       objectReference: {fileID: 0}
     - target: {fileID: 2769453517783528056, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: m_Name
@@ -3495,7 +3495,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6189268278841045747, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.97
+      value: 9.969999
       objectReference: {fileID: 0}
     - target: {fileID: 6189268278841045747, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3617,6 +3617,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 5374291580395261720, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
     - target: {fileID: 6841830872143377306, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
       propertyPath: m_RootOrder
       value: 8
