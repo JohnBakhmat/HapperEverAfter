@@ -1301,13 +1301,13 @@ MonoBehaviour:
   dLoss: 2
   dState: 0
   spreadAngle: 360
-  detectionRange: 7
+  detectionRange: 18
   raycastDensity: 80
   playerLayer:
     serializedVersion: 2
     m_Bits: 320
-  raycastOrigin: {x: 0, y: 0}
-  detectionPower: 20
+  raycastOrigin: {x: 1, y: 0}
+  detectionPowerGain: 2
 --- !u!4 &668272632 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4671606514607238526, guid: d8cb8ef096a596b46990d14d878d3842, type: 3}
