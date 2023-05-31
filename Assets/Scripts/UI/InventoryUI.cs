@@ -35,6 +35,7 @@ namespace UI {
             if (inventory.IsEmpty)
             {
                 image.color = emptyColor;
+                image.sprite = null;
                 return;
             }
             var item = inventory.items[0];
