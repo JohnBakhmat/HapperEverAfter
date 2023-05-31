@@ -11,7 +11,7 @@ ScriptedImporter:
   _reimportOnDependencyChange: 1
   _jsonFile: {fileID: -164016180542632921, guid: 7653afc309af0674091eb39a10257e32, type: 3}
   _pixelsPerUnit: 16
-  _atlas: {fileID: 4343727234628468602, guid: ce5c77f7e3ded6643998a078d17cba25, type: 2}
+  _atlas: {fileID: 4343727234628468602, guid: 65057709c2b9e994daac40eba429e272, type: 2}
   _customLevelPrefab: {instanceID: 0}
   _deparentInRuntime: 0
   _intGridValueColorsVisible: 0

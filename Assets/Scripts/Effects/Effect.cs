@@ -1,10 +1,10 @@
 using System.Linq;
+using UnityEngine;
 
 using Abstract;
 
-using UnityEngine;
-
-namespace Effects {
+namespace Effects
+{
     public abstract class StatusEffect : ScriptableObject
     {
         public Effectable target;
@@ -21,9 +21,12 @@ namespace Effects {
 
         public virtual void Initialize(
             Effectable target,
-            float duration, float power,
-            bool isPermanent = false, bool isStackable = false,
-            bool isUnique = false, bool isBuff = false,
+            float duration,
+            float power,
+            bool isPermanent = false,
+            bool isStackable = false,
+            bool isUnique = false,
+            bool isBuff = false,
             bool isHidden = false
         )
         {
@@ -38,21 +41,25 @@ namespace Effects {
             this.timeRemaining = duration;
         }
 
-
         public virtual void ApplyEffect()
         {
-            if (!TargetExists()) return;
+            if (!TargetExists())
+                return;
 
-            if (isUnique) ApplyUnique();
-            else if (isStackable) ApplyStackable();
-            else target.ApplyEffect(this);
+            if (isUnique)
+                ApplyUnique();
+            else if (isStackable)
+                ApplyStackable();
+            else
+                target.ApplyEffect(this);
 
             OnApply();
         }
 
         public virtual void RemoveEffect()
         {
-            if (!TargetExists()) return;
+            if (!TargetExists())
+                return;
 
             target.RemoveEffect(this);
 
@@ -61,9 +68,11 @@ namespace Effects {
 
         public virtual void UpdateEffect()
         {
-            if (!TargetExists()) return;
+            if (!TargetExists())
+                return;
 
-            if (isPermanent) return;
+            if (isPermanent)
+                return;
 
             timeRemaining -= Time.deltaTime;
             if (timeRemaining <= 0)
@@ -77,7 +86,6 @@ namespace Effects {
         public abstract void OnTick();
         public abstract void OnApply();
         public abstract void OnRemove();
-
 
         private void ApplyStackable()
         {

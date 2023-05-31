@@ -2,15 +2,13 @@ using Player;
 
 using UnityEngine;
 
-namespace Effects {
+namespace Effects
+{
     public class SlownessEffect : StatusEffect
     {
         private PlayerMovement playerMovement;
 
-        public override void OnTick()
-        {
-            Debug.Log("Slowness tick");
-        }
+        public override void OnTick() { }
 
         public override void OnApply()
         {

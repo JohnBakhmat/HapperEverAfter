@@ -1,10 +1,9 @@
 using Abstract;
-
 using Player;
-
 using UnityEngine;
 
-namespace Object {
+namespace Object
+{
     public class Portal : Interactable
     {
         [SerializeField]
