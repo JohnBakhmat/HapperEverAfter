@@ -362,7 +362,13 @@
 					"px": [168,200],
 					"fieldInstances": [
 						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
-						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "InOut", "__tile": null, "defUid": 609, "realEditorValues": [] }
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "Out", "__tile": null, "defUid": 609, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["Out"]
+						}] },
+						{ "__identifier": "IsBossRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 610, "realEditorValues": [] },
+						{ "__identifier": "IsFinish", "__type": "Bool", "__value": false, "__tile": null, "defUid": 611, "realEditorValues": [] },
+						{ "__identifier": "IsStart", "__type": "Bool", "__value": false, "__tile": null, "defUid": 612, "realEditorValues": [] }
 					]
 				},
 				{
@@ -379,7 +385,13 @@
 					"px": [264,72],
 					"fieldInstances": [
 						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
-						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "InOut", "__tile": null, "defUid": 609, "realEditorValues": [] }
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "In", "__tile": null, "defUid": 609, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["In"]
+						}] },
+						{ "__identifier": "IsBossRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 610, "realEditorValues": [] },
+						{ "__identifier": "IsFinish", "__type": "Bool", "__value": false, "__tile": null, "defUid": 611, "realEditorValues": [] },
+						{ "__identifier": "IsStart", "__type": "Bool", "__value": false, "__tile": null, "defUid": 612, "realEditorValues": [] }
 					]
 				}
 			]

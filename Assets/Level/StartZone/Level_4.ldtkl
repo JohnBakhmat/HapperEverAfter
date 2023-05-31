@@ -595,7 +595,10 @@
 						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "In", "__tile": null, "defUid": 609, "realEditorValues": [{
 							"id": "V_String",
 							"params": ["In"]
-						}] }
+						}] },
+						{ "__identifier": "IsBossRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 610, "realEditorValues": [] },
+						{ "__identifier": "IsFinish", "__type": "Bool", "__value": false, "__tile": null, "defUid": 611, "realEditorValues": [] },
+						{ "__identifier": "IsStart", "__type": "Bool", "__value": false, "__tile": null, "defUid": 612, "realEditorValues": [] }
 					]
 				},
 				{
@@ -615,7 +618,10 @@
 						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "Out", "__tile": null, "defUid": 609, "realEditorValues": [{
 							"id": "V_String",
 							"params": ["Out"]
-						}] }
+						}] },
+						{ "__identifier": "IsBossRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 610, "realEditorValues": [] },
+						{ "__identifier": "IsFinish", "__type": "Bool", "__value": false, "__tile": null, "defUid": 611, "realEditorValues": [] },
+						{ "__identifier": "IsStart", "__type": "Bool", "__value": false, "__tile": null, "defUid": 612, "realEditorValues": [] }
 					]
 				}
 			]

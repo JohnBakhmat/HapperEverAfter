@@ -8,7 +8,9 @@ namespace Object
     {
 
         [SerializeField] private Portal target;
-        
+
+        public Portal Target => target;
+
         [SerializeField] private Animator onEnterEffectAnimator;
 
         private bool isConnected;
@@ -28,6 +30,11 @@ namespace Object
 
             this.target = target;
             isConnected = true;
+        }
+
+        public void Disconnect() {
+            isConnected = false;
+            target = null;
         }
     }
 }

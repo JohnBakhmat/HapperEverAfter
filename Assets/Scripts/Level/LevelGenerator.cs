@@ -1,12 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
-
 using LDtkUnity;
-
 using Object;
-
-using Unity.VisualScripting;
-
 using UnityEngine;
 
 namespace Level {
@@ -14,6 +9,7 @@ namespace Level {
         [SerializeField] private List<GameObject> rooms = new();
         [SerializeField] private int roomCount = 3;
         [SerializeField] private string seed = "Seed";
+        [SerializeField] private bool useRandomSeed = false;
         [SerializeField] private Vector3 gap = new(0f, 0f, 0f);
         [SerializeField] private int pivotDirection = -1;
         private Vector3 pivot = Vector3.zero;
@@ -23,11 +19,10 @@ namespace Level {
             GenerateLevel();
         }
 
-        private void Update() {
-            if (Input.GetKeyDown(KeyCode.G)) GenerateLevel();
-        }
 
         private void GenerateLevel() {
+            if (useRandomSeed) 
+                seed = Time.time.ToString();
             NukeLevel();
             GenerateRooms();
             ConnectPortals();
@@ -50,35 +45,44 @@ namespace Level {
         private class PortalDto {
             public Portal portal;
             public PortalType type;
+            public bool isFinish;
+            public bool isBossRoom;
+            public bool isStart;
+        }
+
+        private void NukePortals() {
+            var portals = GameObject.FindGameObjectsWithTag("Portal").ToList();
+            portals.ForEach(p => p.GetComponent<Portal>().Disconnect());
         }
         
         private void ConnectPortals() {
-            var portals = GameObject.FindGameObjectsWithTag("Portal").ToList();
+            NukePortals();
             var rngGods = new System.Random(seed.GetHashCode());
-            
+            var portals = GameObject.FindGameObjectsWithTag("Portal").ToList();
             var shuffledPortals = portals
                 .Select(p => {
                     var portal = p.GetComponent<Portal>();
-                    var type = p.GetComponent<LDtkFields>().GetEnum<PortalType>("PortalType");
+                    var fields = p.GetComponent<LDtkFields>();
                     return new PortalDto {
                         portal = portal,
-                        type = type
+                        type = fields.GetEnum<PortalType>("PortalType"),
+                        isFinish = fields.GetBool("IsFinish"),
+                        isStart = fields.GetBool("IsStart"),
+                        isBossRoom = fields.GetBool("IsBossRoom")
                     };
                 })
-                .ToList()
-                .Shuffle(rngGods)
                 .ToList();
 
             //portal with same parent should not be connected
             var inPortals = shuffledPortals
-                .Where(p => p.type == PortalType.In || p.type == PortalType.InOut)
+                .Where(p => (p.type == PortalType.In || p.type == PortalType.InOut) && !p.isBossRoom)
                 .ToList();
             
             var outPortals = shuffledPortals
-                .Where(p => p.type == PortalType.Out || p.type == PortalType.InOut)
+                .Where(p => (p.type == PortalType.Out || p.type == PortalType.InOut) && !p.isBossRoom)
                 .ToList();
-            
-            
+
+
             foreach (var portalDto in inPortals) {
                 var portal = portalDto.portal;
                 
@@ -86,24 +90,61 @@ namespace Level {
                 var parent = portal.transform.parent;
                 
                 var otherPortals = outPortals
-                    .Where(p => p.portal.transform.parent != parent && !p.portal.IsConnected)
+                    .Where(p => 
+                        p.portal.transform.parent != parent 
+                        && !p.portal.IsConnected
+                        && !p.isFinish
+                    )
                     .Select(p => p.portal)
                     .ToList();
+            
+                if(otherPortals.Count == 0) continue;
                 
-                var otherPortal = otherPortals[rngGods.Next(otherPortals.Count)];
+                var otherPortalId = rngGods.Next(0, otherPortals.Count-1);
+                var otherPortal = otherPortals[otherPortalId];
                 portal.Connect(otherPortal);
                 otherPortal.Connect(portal);
-                
+
+
                 var color = Color.HSVToRGB(
-                    rngGods.Next(0, 255)/ 255f, 
+                    rngGods.Next(0, 255) / 255f,
                     1,
                     1
-                    );
+                );
+                
+                Debug.DrawLine(portal.transform.position, otherPortal.transform.position, color,20f);
+                
                 portal.gameObject.GetComponent<SpriteRenderer>().color = color;
                 otherPortal.gameObject.GetComponent<SpriteRenderer>().color = color;
             }
-        }
+            
+            //Connect bossroom to finish
+            var bossRoom = shuffledPortals
+                .Where(p => p.isBossRoom && p.type == PortalType.In)
+                .Select(p => p.portal).First();
 
+            var finishRoom = shuffledPortals
+                .Where(p => p.isFinish)
+                .Select(p => p.portal)
+                .First();
+            bossRoom.Connect(finishRoom);
+            finishRoom.Connect(bossRoom);
+
+            Debug.DrawLine(bossRoom.transform.position, finishRoom.transform.position, Color.cyan,20f);
+
+            //Connect bossroom to the portal that left.
+            var bossRoomPortal = shuffledPortals
+                .Where(p => p.isBossRoom && p.type == PortalType.Out)
+                .Select(p => p.portal).First();
+
+            var lastPortal = shuffledPortals
+                .Where(p => (p.type == PortalType.In || p.type == PortalType.InOut) && !p.portal.IsConnected)
+                .Select(p => p.portal).First();
+            
+            bossRoomPortal.Connect(lastPortal);
+            lastPortal.Connect(bossRoomPortal);
+            Debug.DrawLine(bossRoomPortal.transform.position, lastPortal.transform.position, Color.red,20f);
+        }
 
         private void NukeLevel() {
             var rooms = GameObject.FindGameObjectsWithTag("Room");
