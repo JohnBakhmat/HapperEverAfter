@@ -1,9 +1,12 @@
+using System;
+
 using Player;
 
 using UnityEngine;
 
 namespace Effects
 {
+    [Serializable]
     public class SlownessEffect : StatusEffect
     {
         private PlayerMovement playerMovement;

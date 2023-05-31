@@ -1,12 +1,11 @@
 using System.Linq;
+
 using UnityEngine;
 
 using Abstract;
 
-namespace Effects
-{
-    public abstract class StatusEffect : ScriptableObject
-    {
+namespace Effects {
+    public abstract class StatusEffect : ScriptableObject {
         public Effectable target;
         public float duration;
         public float power;
@@ -28,8 +27,7 @@ namespace Effects
             bool isUnique = false,
             bool isBuff = false,
             bool isHidden = false
-        )
-        {
+        ) {
             this.target = target;
             this.duration = duration;
             this.power = power;
@@ -41,8 +39,7 @@ namespace Effects
             this.timeRemaining = duration;
         }
 
-        public virtual void ApplyEffect()
-        {
+        public virtual void ApplyEffect() {
             if (!TargetExists())
                 return;
 
@@ -56,8 +53,7 @@ namespace Effects
             OnApply();
         }
 
-        public virtual void RemoveEffect()
-        {
+        public virtual void RemoveEffect() {
             if (!TargetExists())
                 return;
 
@@ -66,54 +62,51 @@ namespace Effects
             OnRemove();
         }
 
-        public virtual void UpdateEffect()
-        {
+        public virtual void UpdateEffect() {
             if (!TargetExists())
                 return;
 
+            OnTick();
+            
             if (isPermanent)
                 return;
 
             timeRemaining -= Time.deltaTime;
-            if (timeRemaining <= 0)
-            {
+            if (timeRemaining <= 0) {
                 RemoveEffect();
             }
 
-            OnTick();
+            
         }
 
-        public abstract void OnTick();
+        public virtual void OnTick() { }
         public abstract void OnApply();
         public abstract void OnRemove();
 
-        private void ApplyStackable()
-        {
-            foreach (var effect in target.Effects.Where(effect => effect.name == this.name))
-            {
+        private void ApplyStackable() {
+            foreach (var effect in target.effects.Where(effect => effect.name == this.name)) {
                 effect.timeRemaining += duration;
                 effect.power += power;
                 return;
             }
+
             target.ApplyEffect(this);
         }
 
-        private void ApplyUnique()
-        {
-            foreach (var effect in target.Effects.Where(effect => effect.name == this.name))
-            {
+        private void ApplyUnique() {
+            foreach (var effect in target.effects.Where(effect => effect.name == this.name)) {
                 effect.RemoveEffect();
             }
+
             target.ApplyEffect(this);
         }
 
-        private bool TargetExists()
-        {
-            if (target == null)
-            {
+        private bool TargetExists() {
+            if (target == null) {
                 Debug.Log("No target for effect");
                 return false;
             }
+
             return true;
         }
     }

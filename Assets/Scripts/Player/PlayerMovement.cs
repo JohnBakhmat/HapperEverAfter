@@ -7,6 +7,7 @@ namespace Player {
         public PlayerStealth stealth;
         public float sprintSpeedModifier = 1.25f;
         public float moveSpeed = 40f;
+        public float loundness = 10f;
     
         private float horizontalInput;
         private bool jump;

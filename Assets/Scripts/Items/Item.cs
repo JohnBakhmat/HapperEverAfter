@@ -21,20 +21,34 @@ namespace Items {
             if (inv.IsFull) return;
 
             inv.PickUp(this);
-            transform.position = caller.transform.position;
-            gameObject.GetComponent<SpriteRenderer>().enabled = false;
-            gameObject.GetComponent<Rigidbody2D>().simulated = false;
+            PickUp(inv);
         }
 
+        public void PickUp(PlayerInventory inv) {
+            transform.position = inv.transform.position;
+            gameObject.GetComponent<SpriteRenderer>().enabled = false;
+            gameObject.GetComponent<Rigidbody2D>().simulated = false;
+            OnPassiveStart(inv);
+        }
+        
+        public void Drop(PlayerInventory source) {
+            gameObject.GetComponent<SpriteRenderer>().enabled = true;
+            gameObject.GetComponent<Rigidbody2D>().simulated = true;
+            OnPassiveEnd(source);
+        }
+        
         public void Use(PlayerInventory player)
         {
             if (!canUse) return;
             Action(player);
             StartCoroutine(Cooldown());
         }
+        
+        protected virtual void Action(PlayerInventory player){}
 
-        protected abstract void Action(PlayerInventory player);
-
+        protected virtual void OnPassiveStart(PlayerInventory player){}
+        protected virtual void OnPassiveEnd(PlayerInventory player){}
+        
         IEnumerator Cooldown()
         {
             canUse = false;
