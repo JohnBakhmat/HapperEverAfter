@@ -34,3 +34,13 @@ public enum Directions
     Left,
     Right
 }
+
+/// <summary>
+/// LDtk Enum for StartZone
+/// </summary>
+public enum PortalType
+{
+    In,
+    Out,
+    InOut
+}

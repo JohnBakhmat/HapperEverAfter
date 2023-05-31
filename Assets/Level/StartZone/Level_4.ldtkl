@@ -590,7 +590,13 @@
 					"height": 32,
 					"defUid": 275,
 					"px": [584,216],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+					"fieldInstances": [
+						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "In", "__tile": null, "defUid": 609, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["In"]
+						}] }
+					]
 				},
 				{
 					"__identifier": "Portal",
@@ -604,7 +610,13 @@
 					"height": 32,
 					"defUid": 275,
 					"px": [72,152],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+					"fieldInstances": [
+						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "Out", "__tile": null, "defUid": 609, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["Out"]
+						}] }
+					]
 				}
 			]
 		}

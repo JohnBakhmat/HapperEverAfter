@@ -6,13 +6,12 @@ namespace Object
 {
     public class Portal : Interactable
     {
-        [SerializeField]
-        Portal target;
 
-        [SerializeField]
-        Animator onEnterEffectAnimator;
+        [SerializeField] private Portal target;
+        
+        [SerializeField] private Animator onEnterEffectAnimator;
 
-        bool _isConnected = false;
+        private bool isConnected;
 
         protected override void Interact(PlayerInteraction caller)
         {
@@ -20,7 +19,7 @@ namespace Object
             onEnterEffectAnimator.SetBool("IsActive", true);
         }
 
-        public bool IsConnected => _isConnected;
+        public bool IsConnected => isConnected;
 
         public void Connect(Portal target)
         {
@@ -28,7 +27,7 @@ namespace Object
                 return;
 
             this.target = target;
-            _isConnected = true;
+            isConnected = true;
         }
     }
 }

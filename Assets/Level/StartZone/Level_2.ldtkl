@@ -311,7 +311,10 @@
 					"height": 32,
 					"defUid": 275,
 					"px": [136,88],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+					"fieldInstances": [
+						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "InOut", "__tile": null, "defUid": 609, "realEditorValues": [] }
+					]
 				},
 				{
 					"__identifier": "Portal",
@@ -325,7 +328,10 @@
 					"height": 32,
 					"defUid": 275,
 					"px": [168,168],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+					"fieldInstances": [
+						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "InOut", "__tile": null, "defUid": 609, "realEditorValues": [] }
+					]
 				}
 			]
 		}
