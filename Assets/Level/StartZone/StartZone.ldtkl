@@ -21,10 +21,10 @@
 	"useAutoIdentifier": false,
 	"bgRelPath": "../Sprites/parallax_background_tile.png",
 	"bgPos": "Cover",
-	"bgPivotX": 0.5,
-	"bgPivotY": 0.5,
+	"bgPivotX": 1,
+	"bgPivotY": 1,
 	"__smartColor": "#ADADB5",
-	"__bgPos": { "topLeftPx": [0,0], "scale": [4.9375,4.9375], "cropRect": [0,85.87341772151899,256,84.25316455696202] },
+	"__bgPos": { "topLeftPx": [0,0], "scale": [4.9375,4.9375], "cropRect": [0,171.74683544303798,256,84.25316455696202] },
 	"externalRelPath": null,
 	"fieldInstances": [
 		{ "__identifier": "isItemRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 602, "realEditorValues": [] },
@@ -915,7 +915,19 @@
 					"height": 32,
 					"defUid": 275,
 					"px": [200,200],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+					"fieldInstances": [
+						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "Out", "__tile": null, "defUid": 609, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["Out"]
+						}] },
+						{ "__identifier": "IsBossRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 610, "realEditorValues": [] },
+						{ "__identifier": "IsFinish", "__type": "Bool", "__value": true, "__tile": null, "defUid": 611, "realEditorValues": [{
+							"id": "V_Bool",
+							"params": [ true ]
+						}] },
+						{ "__identifier": "IsStart", "__type": "Bool", "__value": false, "__tile": null, "defUid": 612, "realEditorValues": [] }
+					]
 				},
 				{
 					"__identifier": "Portal",
@@ -929,7 +941,19 @@
 					"height": 32,
 					"defUid": 275,
 					"px": [1128,296],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+					"fieldInstances": [
+						{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] },
+						{ "__identifier": "PortalType", "__type": "LocalEnum.PortalType", "__value": "In", "__tile": null, "defUid": 609, "realEditorValues": [{
+							"id": "V_String",
+							"params": ["In"]
+						}] },
+						{ "__identifier": "IsBossRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 610, "realEditorValues": [] },
+						{ "__identifier": "IsFinish", "__type": "Bool", "__value": false, "__tile": null, "defUid": 611, "realEditorValues": [] },
+						{ "__identifier": "IsStart", "__type": "Bool", "__value": true, "__tile": null, "defUid": 612, "realEditorValues": [{
+							"id": "V_Bool",
+							"params": [ true ]
+						}] }
+					]
 				}
 			]
 		}

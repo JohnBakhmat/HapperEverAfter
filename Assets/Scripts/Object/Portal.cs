@@ -1,19 +1,19 @@
 using Abstract;
-
 using Player;
-
 using UnityEngine;
 
-namespace Object {
+namespace Object
+{
     public class Portal : Interactable
     {
-        [SerializeField]
-        Portal target;
 
-        [SerializeField]
-        Animator onEnterEffectAnimator;
+        [SerializeField] private Portal target;
 
-        bool _isConnected = false;
+        public Portal Target => target;
+
+        [SerializeField] private Animator onEnterEffectAnimator;
+
+        private bool isConnected;
 
         protected override void Interact(PlayerInteraction caller)
         {
@@ -21,7 +21,7 @@ namespace Object {
             onEnterEffectAnimator.SetBool("IsActive", true);
         }
 
-        public bool IsConnected => _isConnected;
+        public bool IsConnected => isConnected;
 
         public void Connect(Portal target)
         {
@@ -29,7 +29,12 @@ namespace Object {
                 return;
 
             this.target = target;
-            _isConnected = true;
+            isConnected = true;
+        }
+
+        public void Disconnect() {
+            isConnected = false;
+            target = null;
         }
     }
 }
