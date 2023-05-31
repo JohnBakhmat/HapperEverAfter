@@ -16,10 +16,8 @@ public static class Extensions
     {
         hit.transform.GetComponent<Interactable>().TryInteract(caller);
     }
-
-    public static List<T> Shuffle<T>(this List<T> list)
-    {
-        var rng = new System.Random();
+    
+    public static List<T> Shuffle<T>(this List<T> list, System.Random rng) {
         var n = list.Count;
         while (n > 1)
         {
@@ -29,4 +27,11 @@ public static class Extensions
         }
         return list;
     }
+    public static List<T> Shuffle<T>(this List<T> list,string seed)
+    {
+        return list.Shuffle(new System.Random(seed.GetHashCode()));
+    }
+
+    
+    public static List<T> Shuffle<T>(this List<T> list) => list.Shuffle("johnbakhmat");
 }
