@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 
 using Items;
@@ -14,7 +15,7 @@ namespace Player {
         public bool IsFull { get => items.Count >= size; }
         public bool IsEmpty { get => items.Count == 0; }
 
-        public List<Item> items = new List<Item>();
+        public List<Item> items = new();
 
         public void PickUp(Item item)
         {
@@ -23,6 +24,22 @@ namespace Player {
             items.Add(item);
             itemsInside = items.Count;
             item.transform.parent = invGameObject.transform;
+        }
+
+        private void Drop() {
+            if (IsEmpty) return;
+            var item = items[0];
+            items.Remove(item);
+            itemsInside = items.Count;
+            item.transform.parent = null;
+            item.Drop(this);
+        }
+
+
+        private void Update() {
+            if (Input.GetKeyDown(KeyCode.G)) {
+                Drop();
+            }
         }
     }
 }

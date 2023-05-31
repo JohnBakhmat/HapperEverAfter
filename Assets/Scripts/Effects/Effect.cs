@@ -36,7 +36,12 @@ namespace Effects {
             this.isUnique = isUnique;
             this.isBuff = isBuff;
             this.isHidden = isHidden;
-            this.timeRemaining = duration;
+            timeRemaining = duration;
+        }
+
+        public void ApplyEffect(Effectable target) {
+            this.target = target;
+            ApplyEffect();
         }
 
         public virtual void ApplyEffect() {
@@ -53,30 +58,30 @@ namespace Effects {
             OnApply();
         }
 
-        public virtual void RemoveEffect() {
+        public void RemoveEffect(Effectable target) {
+            this.target = target;
+            RemoveEffect();
+        }
+
+        public void RemoveEffect() {
             if (!TargetExists())
                 return;
 
-            target.RemoveEffect(this);
-
             OnRemove();
+            target.RemoveEffect(this);
         }
 
-        public virtual void UpdateEffect() {
+        public void UpdateEffect() {
             if (!TargetExists())
                 return;
 
             OnTick();
-            
+
             if (isPermanent)
                 return;
 
             timeRemaining -= Time.deltaTime;
-            if (timeRemaining <= 0) {
-                RemoveEffect();
-            }
-
-            
+            if (timeRemaining <= 0) RemoveEffect();
         }
 
         public virtual void OnTick() { }
@@ -84,7 +89,7 @@ namespace Effects {
         public abstract void OnRemove();
 
         private void ApplyStackable() {
-            foreach (var effect in target.effects.Where(effect => effect.name == this.name)) {
+            foreach (var effect in target.effects.Where(effect => effect.name == name)) {
                 effect.timeRemaining += duration;
                 effect.power += power;
                 return;
@@ -94,9 +99,7 @@ namespace Effects {
         }
 
         private void ApplyUnique() {
-            foreach (var effect in target.effects.Where(effect => effect.name == this.name)) {
-                effect.RemoveEffect();
-            }
+            foreach (var effect in target.effects.Where(effect => effect.name == name)) effect.RemoveEffect();
 
             target.ApplyEffect(this);
         }

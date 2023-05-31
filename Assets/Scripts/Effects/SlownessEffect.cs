@@ -9,21 +9,16 @@ namespace Effects
     [Serializable]
     public class SlownessEffect : StatusEffect
     {
-        private PlayerMovement playerMovement;
-
-        public override void OnTick() { }
-
-        public override void OnApply()
-        {
-            Debug.Log("Slowness apply");
-            playerMovement = target.GetComponent<PlayerMovement>();
-            playerMovement.moveSpeed -= power;
+        [SerializeField] private float speedModifier = 5f;
+        
+        public override void OnApply() {
+            var pm = target.gameObject.GetComponent<PlayerMovement>();
+            pm.moveSpeed -= speedModifier;
         }
 
-        public override void OnRemove()
-        {
-            Debug.Log("Slowness remove");
-            playerMovement.moveSpeed += power;
+        public override void OnRemove() {
+            var pm = target.gameObject.GetComponent<PlayerMovement>();
+            pm.moveSpeed += speedModifier;
         }
     }
 }

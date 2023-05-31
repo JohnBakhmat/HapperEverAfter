@@ -12,7 +12,7 @@ namespace Items {
         private List<StatusEffect> effects = new();
 
         private void Start() {
-            var swiftness = ScriptableObject.CreateInstance<SwiftnessEffect>();
+            var swiftness = ScriptableObject.CreateInstance<SlownessEffect>();
             var loundness = ScriptableObject.CreateInstance<LoundnessEffect>();
             
             swiftness.Initialize(null, 0f, 1f, isPermanent:true, isHidden:true);
@@ -25,14 +25,14 @@ namespace Items {
         protected override void OnPassiveStart(PlayerInventory player) {
             var effectable = player.gameObject.GetComponent<PlayerEffectable>();
             foreach (var effect in effects) {
-                effect.target = effectable;
-                effect.ApplyEffect();
+                effect.ApplyEffect(effectable);
             }
         }
 
         protected override void OnPassiveEnd(PlayerInventory player) {
+            var effectable = player.gameObject.GetComponent<PlayerEffectable>();
             foreach (var effect in effects) {
-                effect.RemoveEffect();
+                effect.RemoveEffect(effectable);
             }
         }
     }
