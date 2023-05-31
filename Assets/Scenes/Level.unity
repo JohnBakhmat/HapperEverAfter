@@ -221,7 +221,8 @@ MonoBehaviour:
   - {fileID: 8632854223777750949, guid: cd5c146bd6c3edc479ae9a8383b6d51d, type: 3}
   - {fileID: -7039776793821886382, guid: e919238f84eb4a14187c0dadc8de80a7, type: 3}
   roomCount: 4
-  seed: Seed
+  seed: ASS
+  useRandomSeed: 0
   gap: {x: 0, y: 5, z: 0}
   pivotDirection: -1
 --- !u!4 &1018224689
