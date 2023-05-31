@@ -375,20 +375,6 @@
 					"defUid": 275,
 					"px": [264,72],
 					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
-				},
-				{
-					"__identifier": "Portal",
-					"__grid": [39,14],
-					"__pivot": [0.5,0.5],
-					"__tags": [],
-					"__tile": null,
-					"__smartColor": "#2F7ABE",
-					"iid": "1b33b8a0-ed50-11ed-8396-1fb800d2cafc",
-					"width": 16,
-					"height": 32,
-					"defUid": 275,
-					"px": [629,237],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
 				}
 			]
 		}

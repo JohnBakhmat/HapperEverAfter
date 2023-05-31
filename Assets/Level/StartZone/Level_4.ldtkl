@@ -537,20 +537,6 @@
 			"gridTiles": [],
 			"entityInstances": [
 				{
-					"__identifier": "Portal",
-					"__grid": [4,11],
-					"__pivot": [0.5,0.5],
-					"__tags": [],
-					"__tile": null,
-					"__smartColor": "#2F7ABE",
-					"iid": "b985ce10-ed50-11ed-bae8-d73d6eaf98c9",
-					"width": 16,
-					"height": 32,
-					"defUid": 275,
-					"px": [72,176],
-					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
-				},
-				{
 					"__identifier": "Spikes",
 					"__grid": [25,13],
 					"__pivot": [0.5,0.5],
@@ -594,16 +580,30 @@
 				},
 				{
 					"__identifier": "Portal",
-					"__grid": [36,15],
+					"__grid": [36,13],
 					"__pivot": [0.5,0.5],
 					"__tags": [],
 					"__tile": null,
 					"__smartColor": "#2F7ABE",
-					"iid": "45672190-ed50-11ed-bae8-61ca59baa420",
+					"iid": "93c223d0-ed50-11ed-bd76-8bebf00b6a71",
 					"width": 16,
 					"height": 32,
 					"defUid": 275,
-					"px": [584,240],
+					"px": [584,216],
+					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
+				},
+				{
+					"__identifier": "Portal",
+					"__grid": [4,9],
+					"__pivot": [0.5,0.5],
+					"__tags": [],
+					"__tile": null,
+					"__smartColor": "#2F7ABE",
+					"iid": "955b1350-ed50-11ed-bd76-63fbf2de7de5",
+					"width": 16,
+					"height": 32,
+					"defUid": 275,
+					"px": [72,152],
 					"fieldInstances": [{ "__identifier": "EntityType", "__type": "LocalEnum.EntityTypes", "__value": "Portal", "__tile": null, "defUid": 278, "realEditorValues": [] }]
 				}
 			]

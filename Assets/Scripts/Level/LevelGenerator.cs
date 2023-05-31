@@ -11,7 +11,6 @@ namespace Level {
         [SerializeField] private string seed = "Seed";
         [SerializeField] private Vector3 gap = new(0f, 0f, 0f);
         [SerializeField] private int pivotDirection = -1;
-
         private Vector3 pivot = Vector3.zero;
         
         private void GenerateLevel() {
@@ -91,18 +90,4 @@ namespace Level {
             }
         }
     }
-
-    public class RoomDto {
-        public string id;
-        public bool isRequired;
-        public bool isUnique;
-        public bool isItemRoom;
-        public GameObject room;
-        public LDtkComponentLevel levelComponent;
-
-        public override string ToString() {
-            return $"id:{id} isRequired:{isRequired} isUnique:{isUnique} isItemRoom:{isItemRoom}";
-        }
-    }
-    
 }
