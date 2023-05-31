@@ -28,8 +28,14 @@
 	"externalRelPath": null,
 	"fieldInstances": [
 		{ "__identifier": "isItemRoom", "__type": "Bool", "__value": false, "__tile": null, "defUid": 602, "realEditorValues": [] },
-		{ "__identifier": "isUnique", "__type": "Bool", "__value": false, "__tile": null, "defUid": 604, "realEditorValues": [] },
-		{ "__identifier": "isRequired", "__type": "Bool", "__value": false, "__tile": null, "defUid": 605, "realEditorValues": [] }
+		{ "__identifier": "isUnique", "__type": "Bool", "__value": true, "__tile": null, "defUid": 604, "realEditorValues": [{
+			"id": "V_Bool",
+			"params": [ true ]
+		}] },
+		{ "__identifier": "isRequired", "__type": "Bool", "__value": true, "__tile": null, "defUid": 605, "realEditorValues": [{
+			"id": "V_Bool",
+			"params": [ true ]
+		}] }
 	],
 	"layerInstances": [
 		{

@@ -46,16 +46,16 @@ namespace Level {
             var notRequired = roomData
                 .Where(r => !r.isRequired).ToList();
 
-            // if (notRequired.Count < roomCount) {
-            //     var diff = roomCount - notRequired.Count;
-            //     //Pad with non unique rooms
-            //     notRequired = notRequired
-            //         .SelectMany(t=>
-            //             Enumerable.Repeat(t, t.isUnique ? 1 : diff)
-            //             )
-            //         .ToList();
-            // }
-            //
+            if (notRequired.Count < roomCount) {
+                var diff = roomCount - notRequired.Count;
+                //Pad with non unique rooms
+                notRequired = notRequired
+                    .SelectMany(t=>
+                        Enumerable.Repeat(t, t.isUnique ? 1 : diff)
+                        )
+                    .ToList();
+            }
+            
             notRequired = notRequired.Shuffle(rngGods).Take(roomCount).ToList();
 
             foreach (var roomDto in notRequired) {
