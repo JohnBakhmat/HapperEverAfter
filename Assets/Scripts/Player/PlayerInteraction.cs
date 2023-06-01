@@ -16,11 +16,11 @@ namespace Player {
         [SerializeField] private PlayerStealth stealth;
 
         public void HideInteractionIcon() {
-            interactionUI.isShown = false;
+            interactionUI.IsShown = false;
         }
 
         public void ShowInteractionIcon() {
-            interactionUI.isShown = true;
+            interactionUI.IsShown = true;
         }
 
 

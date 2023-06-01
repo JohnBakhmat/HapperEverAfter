@@ -1,54 +1,28 @@
 using UnityEngine;
 
 namespace Player {
-    public class InteractionUI : MonoBehaviour
-    {
-
+    public class InteractionUI : MonoBehaviour {
         [SerializeField] private Sprite shown;
         [SerializeField] private Sprite hidden;
         [SerializeField] private SpriteRenderer sr;
 
         [SerializeField] private PlayerController pc;
-        private bool _isShown;
+        private bool isShown;
 
-        public bool isShown
-        {
-            get => _isShown;
-            set
-            {
-                _isShown = value;
-
-                if (_isShown)
-                {
-                    sr.sprite = shown;
-                }
-                else
-                {
-                    sr.sprite = hidden;
-                }
-
+        public bool IsShown {
+            set {
+                isShown = value;
+                sr.sprite = isShown ? shown : hidden;
             }
         }
 
-        void Start()
-        {
+        private void Start() {
             if (!pc)
-                pc = this.gameObject.GetComponentInParent<PlayerController>();
-
-
+                pc = gameObject.GetComponentInParent<PlayerController>();
         }
 
-        void Update()
-        {
-            if (!pc.IsFacingRight)
-            {
-                sr.flipX = true;
-            }
-            else
-            {
-                sr.flipX = false;
-            }
+        private void Update() {
+            sr.flipX = !pc.IsFacingRight;
         }
-
     }
 }
