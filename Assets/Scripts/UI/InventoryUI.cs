@@ -13,8 +13,7 @@ namespace UI {
 
         [Header("Sprites")] [SerializeField] private Sprite emptyBorder;
         [SerializeField] private Sprite fullBorder;
-
-        private AudioSource audioSource;
+        
         private Image image;
         private Image borderImage;
 
@@ -35,7 +34,7 @@ namespace UI {
             }
 
             var item = inventory.items[0];
-
+            image.sprite = item.icon;
             if (item.CanUse) {
                 currentCooldownState = CooldownState.Cooldown;
                 borderImage.sprite = emptyBorder;
@@ -44,19 +43,13 @@ namespace UI {
                 currentCooldownState = CooldownState.Ready;
                 image.color = fullColor;
                 borderImage.sprite = fullBorder;
-
-                if (currentCooldownState != previousCooldownState) audioSource.Play();
             }
-
-            image.sprite = item.icon;
-
             previousCooldownState = currentCooldownState;
         }
 
         private void Start() {
             image = slot.GetComponent<Image>();
             borderImage = border.GetComponent<Image>();
-            audioSource = GetComponent<AudioSource>();
             image.preserveAspect = true;
         }
     }

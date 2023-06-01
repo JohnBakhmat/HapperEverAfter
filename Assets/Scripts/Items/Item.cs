@@ -18,8 +18,11 @@ namespace Items {
         protected override void Interact(PlayerInteraction caller)
         {
             var inv = caller.GetComponent<PlayerInventory>();
-            if (inv.IsFull) return;
 
+            if (inv.IsFull) {
+                inv.Drop();
+            }
+            
             inv.PickUp(this);
             PickUp(inv);
         }

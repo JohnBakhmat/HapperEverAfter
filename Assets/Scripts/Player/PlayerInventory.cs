@@ -25,7 +25,7 @@ namespace Player {
             item.transform.parent = invGameObject.transform;
         }
 
-        private void Drop() {
+        public void Drop() {
             if (IsEmpty) return;
             var item = items[0];
             items.Remove(item);
