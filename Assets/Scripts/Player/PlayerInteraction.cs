@@ -29,10 +29,9 @@ namespace Player {
             Physics2D.BoxCastNonAlloc(transform.position, boxSize, 0, Vector2.zero, hits);
             if (hits.Length > 0) {
                 var interactable = hits.FirstOrDefault(hit => hit && hit.IsInteractable());
-                if (interactable) {
+                if (interactable)
                     // changable in extensions
                     interactable.Interact(this);
-                }
             }
         }
 
@@ -55,9 +54,7 @@ namespace Player {
 
 
         private void Update() {
-            if (Input.GetButtonDown("Interact")) {
-                TryInteract();
-            }
+            if (Input.GetButtonDown("Interact")) TryInteract();
         }
     }
 }

@@ -3,10 +3,9 @@ using System.Collections.Generic;
 using UnityEngine;
 
 namespace Items {
-    public class ItemSpawner : MonoBehaviour
-    {
+    public class ItemSpawner : MonoBehaviour {
         [SerializeField] private List<GameObject> items = new();
-        
+
         private void Start() {
             var random = new System.Random();
             var index = random.Next(items.Count);

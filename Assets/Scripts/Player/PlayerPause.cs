@@ -13,7 +13,7 @@ namespace Player {
                     Pause();
             }
         }
-        
+
         public void Unpause() {
             isPaused = false;
             Time.timeScale = 1f;
@@ -25,6 +25,5 @@ namespace Player {
             Time.timeScale = 0f;
             pauseScreen.gameObject.SetActive(true);
         }
-        
     }
 }

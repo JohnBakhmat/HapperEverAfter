@@ -4,13 +4,11 @@ using Player;
 
 using UnityEngine;
 
-namespace Effects
-{
+namespace Effects {
     [Serializable]
-    public class SlownessEffect : StatusEffect
-    {
+    public class SlownessEffect : StatusEffect {
         [SerializeField] private float speedModifier = 5f;
-        
+
         public override void OnApply() {
             var pm = target.gameObject.GetComponent<PlayerMovement>();
             pm.moveSpeed -= speedModifier;

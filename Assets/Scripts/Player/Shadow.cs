@@ -1,13 +1,10 @@
 using UnityEngine;
 
 namespace Player {
-    public class Shadow : MonoBehaviour
-    {
+    public class Shadow : MonoBehaviour {
+        [SerializeField] private SpriteRenderer sr;
 
-        [SerializeField] SpriteRenderer sr;
-
-        public void SetActive(bool active)
-        {
+        public void SetActive(bool active) {
             sr.enabled = active;
         }
     }

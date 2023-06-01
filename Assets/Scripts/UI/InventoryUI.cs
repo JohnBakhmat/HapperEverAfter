@@ -13,7 +13,7 @@ namespace UI {
 
         [Header("Sprites")] [SerializeField] private Sprite emptyBorder;
         [SerializeField] private Sprite fullBorder;
-        
+
         private Image image;
         private Image borderImage;
 
@@ -44,6 +44,7 @@ namespace UI {
                 image.color = fullColor;
                 borderImage.sprite = fullBorder;
             }
+
             previousCooldownState = currentCooldownState;
         }
 

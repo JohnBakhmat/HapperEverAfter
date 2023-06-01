@@ -5,17 +5,17 @@ using UnityEngine;
 namespace Effects {
     public class LoudnessEffect : StatusEffect {
         [SerializeField] private float loudnessModifier = 5f;
-        
+
         public override void OnApply() {
             var pm = target.gameObject.GetComponent<PlayerMovement>();
             pm.loundness += loudnessModifier;
-            if(pm.loundness < 0) pm.loundness = 0;
+            if (pm.loundness < 0) pm.loundness = 0;
         }
 
         public override void OnRemove() {
             var pm = target.gameObject.GetComponent<PlayerMovement>();
             pm.loundness -= loudnessModifier;
-            if(pm.loundness < 0) pm.loundness = 0;
+            if (pm.loundness < 0) pm.loundness = 0;
         }
     }
 }

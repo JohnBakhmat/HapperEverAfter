@@ -3,9 +3,9 @@
 using UnityEngine;
 
 namespace Effects {
-    public class SwiftnessEffect: StatusEffect {
+    public class SwiftnessEffect : StatusEffect {
         [SerializeField] private float speedModifier = 5f;
-        
+
         public override void OnApply() {
             var pm = target.gameObject.GetComponent<PlayerMovement>();
             pm.moveSpeed += speedModifier;

@@ -1,7 +1,10 @@
 using System.Collections.Generic;
 using System.Linq;
+
 using LDtkUnity;
+
 using Object;
+
 using UnityEngine;
 
 namespace Level {
@@ -21,7 +24,7 @@ namespace Level {
 
 
         private void GenerateLevel() {
-            if (useRandomSeed) 
+            if (useRandomSeed)
                 seed = Time.time.ToString();
             NukeLevel();
             GenerateRooms();
@@ -54,7 +57,7 @@ namespace Level {
             var portals = GameObject.FindGameObjectsWithTag("Portal").ToList();
             portals.ForEach(p => p.GetComponent<Portal>().Disconnect());
         }
-        
+
         private void ConnectPortals() {
             NukePortals();
             var rngGods = new System.Random(seed.GetHashCode());
@@ -77,7 +80,7 @@ namespace Level {
             var inPortals = shuffledPortals
                 .Where(p => (p.type == PortalType.In || p.type == PortalType.InOut) && !p.isBossRoom)
                 .ToList();
-            
+
             var outPortals = shuffledPortals
                 .Where(p => (p.type == PortalType.Out || p.type == PortalType.InOut) && !p.isBossRoom)
                 .ToList();
@@ -85,22 +88,22 @@ namespace Level {
 
             foreach (var portalDto in inPortals) {
                 var portal = portalDto.portal;
-                
+
                 if (portal.IsConnected) continue;
                 var parent = portal.transform.parent;
-                
+
                 var otherPortals = outPortals
-                    .Where(p => 
-                        p.portal.transform.parent != parent 
+                    .Where(p =>
+                        p.portal.transform.parent != parent
                         && !p.portal.IsConnected
                         && !p.isFinish
                     )
                     .Select(p => p.portal)
                     .ToList();
-            
-                if(otherPortals.Count == 0) continue;
-                
-                var otherPortalId = rngGods.Next(0, otherPortals.Count-1);
+
+                if (otherPortals.Count == 0) continue;
+
+                var otherPortalId = rngGods.Next(0, otherPortals.Count - 1);
                 var otherPortal = otherPortals[otherPortalId];
                 portal.Connect(otherPortal);
                 otherPortal.Connect(portal);
@@ -111,13 +114,13 @@ namespace Level {
                     1,
                     1
                 );
-                
-                Debug.DrawLine(portal.transform.position, otherPortal.transform.position, color,20f);
-                
+
+                Debug.DrawLine(portal.transform.position, otherPortal.transform.position, color, 20f);
+
                 portal.gameObject.GetComponent<SpriteRenderer>().color = color;
                 otherPortal.gameObject.GetComponent<SpriteRenderer>().color = color;
             }
-            
+
             //Connect bossroom to finish
             var bossRoom = shuffledPortals
                 .Where(p => p.isBossRoom && p.type == PortalType.In)
@@ -130,7 +133,7 @@ namespace Level {
             bossRoom.Connect(finishRoom);
             finishRoom.Connect(bossRoom);
 
-            Debug.DrawLine(bossRoom.transform.position, finishRoom.transform.position, Color.cyan,20f);
+            Debug.DrawLine(bossRoom.transform.position, finishRoom.transform.position, Color.cyan, 20f);
 
             //Connect bossroom to the portal that left.
             var bossRoomPortal = shuffledPortals
@@ -140,10 +143,10 @@ namespace Level {
             var lastPortal = shuffledPortals
                 .Where(p => (p.type == PortalType.In || p.type == PortalType.InOut) && !p.portal.IsConnected)
                 .Select(p => p.portal).First();
-            
+
             bossRoomPortal.Connect(lastPortal);
             lastPortal.Connect(bossRoomPortal);
-            Debug.DrawLine(bossRoomPortal.transform.position, lastPortal.transform.position, Color.red,20f);
+            Debug.DrawLine(bossRoomPortal.transform.position, lastPortal.transform.position, Color.red, 20f);
         }
 
         private void NukeLevel() {

@@ -33,7 +33,7 @@ ScriptedImporter:
   - _key: Portal
     _asset: {fileID: 6016633658573500399, guid: d8cb8ef096a596b46990d14d878d3842, type: 3}
   - _key: JumpPad
-    _asset: {instanceID: 0}
+    _asset: {fileID: 5395075699487192609, guid: fe6167a9f7a41a345ac85f9424ee7ad8, type: 3}
   - _key: Spikes
     _asset: {instanceID: 0}
   - _key: Item_Spawner

@@ -1,7 +1,6 @@
 namespace Level {
     [System.Serializable]
-    public enum EntityType
-    {
+    public enum EntityType {
         Portal
     }
 }

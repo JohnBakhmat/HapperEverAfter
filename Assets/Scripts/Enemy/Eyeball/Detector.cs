@@ -1,4 +1,5 @@
 ﻿using UI;
+
 using UnityEngine;
 
 namespace Enemy.Eyeball {
@@ -20,17 +21,17 @@ namespace Enemy.Eyeball {
         private void UpdateUI() {
             dUI.SetDetectionProgress(dAmount / dMax);
         }
-        
-        
+
+
         protected void AddDetectionProgress(float amount) {
-            if(dAmount < dMax) dAmount += amount;
+            if (dAmount < dMax) dAmount += amount;
         }
 
         private void ForgetDetectionProgress(float amount) {
             dAmount -= amount * dLoss;
             if (dAmount < dMin) dAmount = dMin;
         }
-        
+
 
         protected abstract void Detect();
     }

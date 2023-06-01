@@ -6,10 +6,8 @@ using Items;
 using UnityEngine;
 
 namespace Player {
-    public class PlayerInventory : MonoBehaviour
-    {
-        [Range(0, 10)]
-        [SerializeField] private int size;
+    public class PlayerInventory : MonoBehaviour {
+        [Range(0, 10)] [SerializeField] private int size;
 
         [SerializeField] private GameObject invGameObject;
         public bool IsFull => items.Count >= size;
@@ -17,8 +15,7 @@ namespace Player {
 
         public List<Item> items = new();
 
-        public void PickUp(Item item)
-        {
+        public void PickUp(Item item) {
             if (IsFull) return;
 
             items.Add(item);
@@ -38,15 +35,11 @@ namespace Player {
             var item = items[0];
             item.Use(this);
         }
-        
-        
+
+
         private void Update() {
-            if (Input.GetKeyDown(KeyCode.G)) {
-                Drop();
-            }
-            if (Input.GetKeyDown(KeyCode.F)) {
-                Use();
-            }
+            if (Input.GetKeyDown(KeyCode.G)) Drop();
+            if (Input.GetKeyDown(KeyCode.F)) Use();
         }
     }
 }

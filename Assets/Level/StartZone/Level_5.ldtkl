@@ -1284,6 +1284,20 @@
 						{ "__identifier": "IsFinish", "__type": "Bool", "__value": false, "__tile": null, "defUid": 611, "realEditorValues": [] },
 						{ "__identifier": "IsStart", "__type": "Bool", "__value": false, "__tile": null, "defUid": 612, "realEditorValues": [] }
 					]
+				},
+				{
+					"__identifier": "JumpPad",
+					"__grid": [48,12],
+					"__pivot": [0.5,1],
+					"__tags": [],
+					"__tile": null,
+					"__smartColor": "#B86F50",
+					"iid": "c6813bd0-ed50-11ed-a1df-310b24f973f5",
+					"width": 16,
+					"height": 8,
+					"defUid": 590,
+					"px": [776,208],
+					"fieldInstances": [{ "__identifier": "Facing", "__type": "LocalEnum.Directions", "__value": "Up", "__tile": null, "defUid": 595, "realEditorValues": [] }]
 				}
 			]
 		}

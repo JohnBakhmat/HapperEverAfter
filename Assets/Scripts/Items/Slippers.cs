@@ -8,11 +8,11 @@ namespace Items {
         private void Start() {
             var slowness = ScriptableObject.CreateInstance<SlownessEffect>();
             var quietness = ScriptableObject.CreateInstance<QuietnessEffect>();
-            
-            slowness.Initialize(null, 0f, 1f, isPermanent:true, isHidden:true);
-            quietness.Initialize(null, 0f, 1f, isPermanent:true, isHidden:true);
-            
-            effects.Add(slowness); 
+
+            slowness.Initialize(null, 0f, 1f, true, isHidden: true);
+            quietness.Initialize(null, 0f, 1f, true, isHidden: true);
+
+            effects.Add(slowness);
             effects.Add(quietness);
         }
     }

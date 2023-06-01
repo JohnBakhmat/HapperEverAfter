@@ -5,14 +5,11 @@ using Object;
 using UnityEngine;
 
 namespace Level {
-    public class PortalConnecter : MonoBehaviour
-    {
-        public void PortalConnectionPhase()
-        {
+    public class PortalConnecter : MonoBehaviour {
+        public void PortalConnectionPhase() {
             var portals = GameObject.FindGameObjectsWithTag("Portal").ToList().Shuffle();
 
-            portals.ForEach(portal =>
-            {
+            portals.ForEach(portal => {
                 var identity = portal.GetComponent<EntityIdentity>();
                 var roomId = identity.RoomId;
 
@@ -22,8 +19,7 @@ namespace Level {
                     .Where(p => p != portal)
                     .FirstOrDefault();
 
-                if (target != null)
-                {
+                if (target != null) {
                     var portalComponent = portal.GetComponent<Portal>();
                     var targetComponent = target.GetComponent<Portal>();
 

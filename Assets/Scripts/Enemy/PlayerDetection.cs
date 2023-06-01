@@ -1,8 +1,7 @@
 namespace Enemy {
-    public enum DetectionState
-    {
+    public enum DetectionState {
         Lost,
         Suspicious,
-        Detected,
+        Detected
     }
 }

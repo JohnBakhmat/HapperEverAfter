@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 
 namespace Player {
-    public class PlayerStealth : MonoBehaviour{
+    public class PlayerStealth : MonoBehaviour {
         [SerializeField] private bool isHidden;
         [SerializeField] private bool isLoud;
 
