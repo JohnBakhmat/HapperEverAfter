@@ -39,7 +39,9 @@ ScriptedImporter:
   - _key: Item_Spawner
     _asset: {fileID: 8828854386952182829, guid: 3f63d12a0c3f9394686c18d0521d7143, type: 3}
   - _key: Finish
-    _asset: {instanceID: 0}
+    _asset: {fileID: 5734668247200675264, guid: e606f50e0e0def74a983ae30a59c1c25, type: 3}
+  - _key: Start
+    _asset: {fileID: 3533351219328915721, guid: 517fdb4fec9c06441b81a4acc13755b7, type: 3}
   _enumGenerate: 1
   _enumPath: 
   _enumNamespace: 
