@@ -224,7 +224,7 @@ MonoBehaviour:
   seed: ASS
   useRandomSeed: 0
   gap: {x: 0, y: 5, z: 0}
-  pivotDirection: -1
+  pivotDirection: 1
 --- !u!4 &1018224689
 Transform:
   m_ObjectHideFlags: 0

@@ -16,7 +16,12 @@ public class CameraFixer : MonoBehaviour {
     }
 
     private void Update() {
-        if (!virtualCamera.Follow)
-            virtualCamera.Follow = FindObjectOfType<PlayerController>().transform;
+        if (!virtualCamera.Follow) {
+            var player = FindObjectOfType<PlayerController>().transform;
+            if (player)
+                virtualCamera.Follow = player;
+
+        }
+
     }
 }

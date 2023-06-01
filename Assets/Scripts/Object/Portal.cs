@@ -17,9 +17,15 @@ namespace Object {
         protected override void Interact(PlayerInteraction caller) {
             if (!isConnected) return;
             caller.transform.position = target.transform.position;
-            onEnterEffectAnimator.SetBool("IsActive", true);
+            if(!onEnterEffectAnimator)
+                onEnterEffectAnimator.SetBool("IsActive", true);
         }
 
+        private void Start() {
+            if (!onEnterEffectAnimator)
+                onEnterEffectAnimator = GetComponent<Animator>();
+        }
+        
         public bool IsConnected => isConnected;
 
         public void Connect(Portal target) {
