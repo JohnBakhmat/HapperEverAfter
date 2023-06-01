@@ -654,9 +654,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   blockInteraction: 0
-  cooldownTime: 1
+  cooldownTime: 0
   canUse: 1
-  isOneTimeUse: 0
+  canUseNow: 1
+  isOneTimeUse: 1
   icon: {fileID: -5508066719944625335, guid: f21a569fbf032ec42b77dca0c29772f3, type: 3}
   damageHeal: -10
 --- !u!50 &544510050
@@ -837,7 +838,7 @@ Transform:
   m_GameObject: {fileID: 544510048}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 25.3, y: -0.3266, z: -0.37342504}
-  m_LocalScale: {x: 6, y: 6, z: 6}
+  m_LocalScale: {x: 3.9, y: 3.9, z: 3.9}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -2511,7 +2512,7 @@ Transform:
   m_GameObject: {fileID: 4616283233588183662}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 23.56, y: -0.3266, z: -0.37342504}
-  m_LocalScale: {x: 6, y: 6, z: 6}
+  m_LocalScale: {x: 3.9, y: 3.9, z: 3.9}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -2697,9 +2698,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   blockInteraction: 0
-  cooldownTime: 1
+  cooldownTime: 0
   canUse: 1
-  isOneTimeUse: 0
+  canUseNow: 1
+  isOneTimeUse: 1
   icon: {fileID: 4503973885825846514, guid: f21a569fbf032ec42b77dca0c29772f3, type: 3}
   damageHeal: 10
 --- !u!1001 &8979277326958735188

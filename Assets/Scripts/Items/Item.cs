@@ -48,7 +48,8 @@ namespace Items {
             if (!canUse) return;
             Action(player);
             if (isOneTimeUse) {
-                Destroy(this);
+                player.Drop();
+                Destroy(gameObject);
             }
             StartCoroutine(Cooldown());
         }
