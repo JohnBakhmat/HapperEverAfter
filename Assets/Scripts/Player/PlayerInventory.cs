@@ -33,10 +33,19 @@ namespace Player {
             item.Drop(this);
         }
 
-
+        public void Use() {
+            if (IsEmpty) return;
+            var item = items[0];
+            item.Use(this);
+        }
+        
+        
         private void Update() {
             if (Input.GetKeyDown(KeyCode.G)) {
                 Drop();
+            }
+            if (Input.GetKeyDown(KeyCode.F)) {
+                Use();
             }
         }
     }

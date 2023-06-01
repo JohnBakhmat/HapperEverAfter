@@ -10,7 +10,7 @@ public class EnemyDamage : MonoBehaviour
     {
         if (collider.CompareTag("Player"))
         {
-            collider.GetComponent<PlayerHealth>().TakeDamage(touchDamage, this.gameObject);
+            collider.GetComponent<PlayerHealth>().TakeDamageHeal(touchDamage, this.gameObject);
         }
     }
 }

@@ -9,11 +9,14 @@ using UnityEngine;
 namespace Items {
     public abstract class Item : Interactable
     {
-        [SerializeField] protected float cooldownTime = 1f;
+        [SerializeField] protected float cooldownTime = 2f;
         [SerializeField] protected bool canUse = true;
+        [SerializeField] protected bool canUseNow = true;
+        [SerializeField] protected bool isOneTimeUse;
         [SerializeField] public Sprite icon;
 
-        public bool CanUse { get => canUse; }
+        public bool CanUse => canUse;
+        public bool CanUseNow => canUseNow;
 
         protected override void Interact(PlayerInteraction caller)
         {
@@ -44,6 +47,9 @@ namespace Items {
         {
             if (!canUse) return;
             Action(player);
+            if (isOneTimeUse) {
+                Destroy(this);
+            }
             StartCoroutine(Cooldown());
         }
         
@@ -51,12 +57,12 @@ namespace Items {
 
         protected virtual void OnPassiveStart(PlayerInventory player){}
         protected virtual void OnPassiveEnd(PlayerInventory player){}
-        
-        IEnumerator Cooldown()
+
+        private IEnumerator Cooldown()
         {
-            canUse = false;
+            canUseNow = false;
             yield return new WaitForSeconds(cooldownTime);
-            canUse = true;
+            canUseNow = true;
         }
 
     }

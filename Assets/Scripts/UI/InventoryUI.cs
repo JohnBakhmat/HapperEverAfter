@@ -35,7 +35,7 @@ namespace UI {
 
             var item = inventory.items[0];
             image.sprite = item.icon;
-            if (item.CanUse) {
+            if (item.CanUse && !item.CanUseNow) {
                 currentCooldownState = CooldownState.Cooldown;
                 borderImage.sprite = emptyBorder;
             }
