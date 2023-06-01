@@ -35,7 +35,8 @@
 		{ "__identifier": "isRequired", "__type": "Bool", "__value": true, "__tile": null, "defUid": 605, "realEditorValues": [{
 			"id": "V_Bool",
 			"params": [ true ]
-		}] }
+		}] },
+		{ "__identifier": "isSpawnable", "__type": "Bool", "__value": true, "__tile": null, "defUid": 614, "realEditorValues": [] }
 	],
 	"layerInstances": [
 		{

@@ -7,15 +7,14 @@ using Player;
 
 using UnityEngine;
 
-public class CameraFixer : MonoBehaviour
-{
+public class CameraFixer : MonoBehaviour {
     [SerializeField] private CinemachineVirtualCamera virtualCamera;
 
     private void Start() {
-        if(!virtualCamera)
+        if (!virtualCamera)
             virtualCamera = GetComponent<CinemachineVirtualCamera>();
     }
-    
+
     private void Update() {
         if (!virtualCamera.Follow)
             virtualCamera.Follow = FindObjectOfType<PlayerController>().transform;

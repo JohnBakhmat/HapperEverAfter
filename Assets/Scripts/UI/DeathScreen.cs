@@ -5,23 +5,22 @@ using UnityEngine;
 using static UnityEngine.SceneManagement.SceneManager;
 
 namespace UI {
-    public class DeathScreen : MonoBehaviour {
+    public class DeathScreen : Menu {
         [SerializeField] private TextMeshProUGUI deathText;
 
         public void Trigger(string killer) {
             deathText.text = killer;
-            gameObject.SetActive(true);
+            Show();
         }
 
 
         public void Restart() {
-            gameObject.SetActive(false);
+            Hide();
             var currentScene = GetActiveScene();
             LoadScene(currentScene.name);
         }
 
         public void GoToMainMenu() {
-            Debug.Log("Go to main menu");
             LoadScene("Scenes/Start");
         }
     }

@@ -27,6 +27,11 @@ namespace UI {
 
 
         private void Update() {
+            if (!inventory) {
+                inventory = FindObjectOfType<PlayerInventory>();
+                return;
+            }
+
             if (inventory.IsEmpty) {
                 image.color = emptyColor;
                 image.sprite = null;
