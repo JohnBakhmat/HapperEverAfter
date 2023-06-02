@@ -1,4 +1,6 @@
-﻿using UnityEngine;
+﻿using System;
+
+using UnityEngine;
 
 using Pathfinding;
 
@@ -10,9 +12,21 @@ namespace Enemy.Ear {
         [SerializeField] private float jumpCooldownTimer = 0f;
         [SerializeField] private Rigidbody2D rb;
         [SerializeField] private AIPath aiPath;
-
+        [SerializeField] private EarDetection detection;
+        [SerializeField] private Transform idlePosition;
+        [SerializeField] private AIDestinationSetter destinationSetter;
+        
         private bool isJumping;
         private bool canJump => jumpCooldownTimer == 0;
+
+        private void Start() {
+            rb = GetComponent<Rigidbody2D>();
+            aiPath = GetComponent<AIPath>();
+            detection = GetComponentInChildren<EarDetection>();
+            idlePosition = new GameObject("IdlePosition").transform;
+            idlePosition.position = transform.position;
+            destinationSetter = GetComponent<AIDestinationSetter>();
+        }
 
         private void Update() {
             if (jumpCooldownTimer > 0f)
@@ -20,7 +34,22 @@ namespace Enemy.Ear {
             else
                 jumpCooldownTimer = 0f;
 
-            if (Input.GetKeyDown(KeyCode.K)) isJumping = true;
+            if (detection.dState == DetectionState.Detected) Chase();
+
+            var distanceBack = Vector2.Distance(transform.position, idlePosition.position);
+            Debug.Log(distanceBack);
+            if (detection.dState == DetectionState.Lost 
+                &&  distanceBack > 4f
+                ) ReturnToIdle();
+        }
+
+        private void Chase() {
+            destinationSetter.target = GameObject.FindGameObjectWithTag("Player").transform;
+            isJumping = true;
+        }
+        private void ReturnToIdle() {
+            destinationSetter.target = idlePosition;
+            isJumping = true;
         }
 
         private void FixedUpdate() {
@@ -31,14 +60,16 @@ namespace Enemy.Ear {
         }
 
         private void Jump() {
+            var up = aiPath.targetDirection.normalized.y > 0 ? 1 : -1;
+            
+            
             var direction = new Vector3(
-                aiPath.targetDirection.normalized.x, 
-                aiPath.targetDirection.normalized.y * yJumpForce, 
+                aiPath.targetDirection.normalized.x * jumpForce, 
+                up * yJumpForce, 
                 0f
                 );
-            Debug.Log($"{direction}");
-            var jumpVector = direction * jumpForce;
-            rb.AddForce(jumpVector, ForceMode2D.Impulse);
+
+            rb.AddForce(direction, ForceMode2D.Impulse);
             jumpCooldownTimer = jumpCooldown;
         }
     }

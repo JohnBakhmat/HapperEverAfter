@@ -9,13 +9,25 @@ namespace Enemy.Eyeball {
         [SerializeField] private float dMax;
         [SerializeField] private float dMin;
         [SerializeField] private float dLoss;
-        [SerializeField] private DetectionState dState = DetectionState.Lost;
+        [SerializeField] public DetectionState dState = DetectionState.Lost;
 
         private void Update() {
             Detect();
             if (dAmount > dMin)
                 ForgetDetectionProgress(Time.deltaTime);
             UpdateUI();
+            UpdateState();
+        }
+
+        private void UpdateState() {
+            var half= dMax / 2;
+            
+            if(dAmount >= half)
+                dState = DetectionState.Detected;
+            else if (dAmount <= half)
+                dState = DetectionState.Lost;
+            else
+                dState = DetectionState.Suspicious;
         }
 
         private void UpdateUI() {

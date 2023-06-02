@@ -30,14 +30,14 @@ Transform:
   m_GameObject: {fileID: 7924763236045785244}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 22.7, y: -0.56, z: 0.57115775}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.64, y: 0.64, z: 0.64}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 8707085409621190128}
   - {fileID: 5923900110757236212}
   - {fileID: 5907087685031131617}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &8131451962080926561
 Rigidbody2D:
@@ -51,10 +51,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 3
+  m_Mass: 2
   m_LinearDrag: 0
   m_AngularDrag: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 6
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -133,12 +133,12 @@ MonoBehaviour:
   repathRateCompatibility: NaN
   canSearchCompability: 0
   orientation: 1
-  enableRotation: 1
+  enableRotation: 0
   autoRepath:
     mode: 2
     interval: 0.5
     sensitivity: 10
-    maximumInterval: 2
+    maximumInterval: 0.5
     visualizeSensitivity: 0
   targetCompatibility: {fileID: 0}
   maxAcceleration: -2.5
@@ -162,12 +162,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a90cada75e134c61b834942af7309170, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  jumpForce: 5
+  jumpForce: 10
+  yJumpForce: 30
   jumpCooldown: 1
   jumpCooldownTimer: 0
-  jumpDistance: 5
   rb: {fileID: 8131451962080926561}
   aiPath: {fileID: 7232849107737449104}
+  detection: {fileID: 6848533077762409359}
+  idlePosition: {fileID: 0}
+  destinationSetter: {fileID: 0}
 --- !u!1 &8208029093143503814
 GameObject:
   m_ObjectHideFlags: 0
@@ -216,7 +219,7 @@ MonoBehaviour:
   dAmount: 0
   dMax: 100
   dMin: 0
-  dLoss: 2
+  dLoss: 20
   dState: 0
   spreadAngle: 360
   detectionRange: 18
