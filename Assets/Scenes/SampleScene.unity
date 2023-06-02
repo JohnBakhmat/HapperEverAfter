@@ -258,24 +258,6 @@ TilemapCollider2D:
   m_CorrespondingSourceObject: {fileID: 742848277050785863, guid: 0d00e537891ee014488b9ef0e2e94b1d, type: 3}
   m_PrefabInstance: {fileID: 700228098}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &538221446 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: -7828769237678736768, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
-  m_PrefabInstance: {fileID: 793528566}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &538221457
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 538221446}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6c51b6c8c7fb431da0bb47b10a9c1c2a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  gameObject: {fileID: 677092266482001678, guid: ba4084eebaee9c94399cd7528ebf78ab, type: 3}
 --- !u!4 &593906256 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -7129389892593919870, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
@@ -2440,11 +2422,7 @@ PrefabInstance:
       objectReference: {fileID: 1330209071}
     - target: {fileID: 6799544551850889582, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
       propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7420428268193942749, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
-      propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8217047181534006299, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
       propertyPath: m_ColliderPaths.Array.size
@@ -3597,10 +3575,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: -7828769237678736768, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 538221457}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: -1934345717165055291, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
 --- !u!19719996 &793528567 stripped
 TilemapCollider2D:
@@ -6112,14 +6087,6 @@ PrefabInstance:
       propertyPath: m_Follow
       value: 
       objectReference: {fileID: 1352373897391702817}
-    - target: {fileID: 7190163279166916534, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7190163279166916534, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.4799995
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6133,41 +6100,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 607216868597976367, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3193057910752289882, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
-      propertyPath: m_JumpForce
-      value: 600
-      objectReference: {fileID: 0}
     - target: {fileID: 4679327156157721606, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 4679327156157721606, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5875685612752433291, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
-      propertyPath: moveSpeed
-      value: 20
-      objectReference: {fileID: 0}
     - target: {fileID: 6841830872143377306, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
       propertyPath: m_RootOrder
       value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 6841830872143377306, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.55
-      objectReference: {fileID: 0}
-    - target: {fileID: 6841830872143377306, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.55
-      objectReference: {fileID: 0}
-    - target: {fileID: 6841830872143377306, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.55
       objectReference: {fileID: 0}
     - target: {fileID: 6841830872143377306, guid: b55807164c286d44fa5386c7e8d2a977, type: 3}
       propertyPath: m_LocalPosition.x

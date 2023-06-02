@@ -1801,7 +1801,7 @@
 					"editorDisplayMode": "RefLinkBetweenCenters",
 					"editorDisplayScale": 0,
 					"editorDisplayPos": "Above",
-					"editorLinkStyle": "CurvedArrow",
+					"editorLinkStyle": "ArrowsLine",
 					"editorAlwaysShow": false,
 					"editorShowInWorld": true,
 					"editorCutLongValues": true,

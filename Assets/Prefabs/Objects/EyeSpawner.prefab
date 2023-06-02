@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2019737908389528882}
-  - component: {fileID: -2762875978313840070}
+  - component: {fileID: 2077484211765497858}
   m_Layer: 0
   m_Name: EyeSpawner
   m_TagString: Untagged
@@ -32,7 +32,7 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &-2762875978313840070
+--- !u!114 &2077484211765497858
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -41,7 +41,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3533351219328915721}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1dd4ccdc29250bd45b83cf7a6c13835e, type: 3}
+  m_Script: {fileID: 11500000, guid: 6c51b6c8c7fb431da0bb47b10a9c1c2a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 677092266482001678, guid: ba4084eebaee9c94399cd7528ebf78ab, type: 3}
+  gameObject: {fileID: 677092266482001678, guid: ba4084eebaee9c94399cd7528ebf78ab, type: 3}

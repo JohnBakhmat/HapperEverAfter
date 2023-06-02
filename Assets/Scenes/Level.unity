@@ -145,7 +145,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6189268278841045747, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.00011873245
       objectReference: {fileID: 0}
     - target: {fileID: 6189268278841045747, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: m_LocalPosition.z
@@ -219,6 +219,7 @@ MonoBehaviour:
   - {fileID: 4048174123298161015, guid: 724560715a1de244aa887619c3e7f7ce, type: 3}
   - {fileID: 517554181192661787, guid: e015099f71c58ea44842fe33aa65c4d3, type: 3}
   - {fileID: -7039776793821886382, guid: e919238f84eb4a14187c0dadc8de80a7, type: 3}
+  - {fileID: -7825302295441280094, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
   - {fileID: 7193992676088138839, guid: 8e81b6c0fd673494f90c1f3e7a7ac5d8, type: 3}
   roomCount: 4
   seed: ASS
