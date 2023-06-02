@@ -220,6 +220,7 @@ GameObject:
   - component: {fileID: 1345818050730799049}
   - component: {fileID: 3486640663258261046}
   - component: {fileID: 6161279463172866229}
+  - component: {fileID: 7670934215488116711}
   m_Layer: 0
   m_Name: Eyeball
   m_TagString: Untagged
@@ -236,14 +237,14 @@ Transform:
   m_GameObject: {fileID: 677092266482001678}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 25.79, y: 4.42, z: 0.80959994}
-  m_LocalScale: {x: 3.1464, y: 3.1464, z: 3.1464}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 2, y: 2, z: 2}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1915729282492326273}
   - {fileID: 6015374414910002266}
   - {fileID: 3951424053762795462}
   m_Father: {fileID: 0}
-  m_RootOrder: 10
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &9198077453391049365
 MonoBehaviour:
@@ -322,7 +323,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 677092266482001678}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c9679e68a0f1144e79c664d9a11ca121, type: 3}
   m_Name: 
@@ -351,7 +352,30 @@ MonoBehaviour:
   rayCount: 11
   rayAngle: 50
   rayDistance: 10
-  detectionGain: 0.05
+  detectionGain: 0.1
+  layer:
+    serializedVersion: 2
+    m_Bits: 320
+--- !u!114 &7670934215488116711
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 677092266482001678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a00f2a08a6345eb8cfd9956247e5aa4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  rb: {fileID: 0}
+  aiPath: {fileID: 0}
+  detection: {fileID: 0}
+  destinationSetter: {fileID: 0}
+  patrolPoints:
+  - {fileID: 0}
+  - {fileID: 0}
+  nextPoint: 0
 --- !u!1 &1069541591353471803
 GameObject:
   m_ObjectHideFlags: 0

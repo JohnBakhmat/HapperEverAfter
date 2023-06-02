@@ -47,7 +47,7 @@ ScriptedImporter:
   - _key: EarSpawner
     _asset: {fileID: 3533351219328915721, guid: 5aac8269bb9a5434aaf850c1b9cb5f86, type: 3}
   - _key: EyeSpawner
-    _asset: {fileID: 677092266482001678, guid: ba4084eebaee9c94399cd7528ebf78ab, type: 3}
+    _asset: {fileID: 3533351219328915721, guid: cb07dae40f6796244af47563eb56fccd, type: 3}
   - _key: EyeTrajectoryPoint
     _asset: {instanceID: 0}
   _enumGenerate: 1

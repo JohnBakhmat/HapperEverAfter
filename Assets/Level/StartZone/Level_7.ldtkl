@@ -1176,7 +1176,23 @@
 					"height": 16,
 					"defUid": 619,
 					"px": [1016,40],
-					"fieldInstances": []
+					"fieldInstances": [{ "__identifier": "Trajectory", "__type": "Array<EntityRef>", "__value": [ {
+						"entityIid": "8201cee0-ed50-11ed-8d57-3b28cf6f2abb",
+						"layerIid": "ceab29e2-ed50-11ed-8d57-5168ec6177ee",
+						"levelIid": "ceab29e0-ed50-11ed-8d57-3d8bd918331f",
+						"worldIid": "b33fc660-c640-11ed-a25f-63004a2615cd"
+					}, {
+						"entityIid": "80bb6c30-ed50-11ed-8d57-cf9034dad6b6",
+						"layerIid": "ceab29e2-ed50-11ed-8d57-5168ec6177ee",
+						"levelIid": "ceab29e0-ed50-11ed-8d57-3d8bd918331f",
+						"worldIid": "b33fc660-c640-11ed-a25f-63004a2615cd"
+					} ], "__tile": null, "defUid": 625, "realEditorValues": [ {
+						"id": "V_String",
+						"params": ["8201cee0-ed50-11ed-8d57-3b28cf6f2abb"]
+					}, {
+						"id": "V_String",
+						"params": ["80bb6c30-ed50-11ed-8d57-cf9034dad6b6"]
+					} ] }]
 				},
 				{
 					"__identifier": "Spikes",
