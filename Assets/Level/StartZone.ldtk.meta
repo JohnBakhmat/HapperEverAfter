@@ -45,7 +45,7 @@ ScriptedImporter:
   - _key: Tree
     _asset: {fileID: 1036987527985919423, guid: a62a64d750f7e964998b98ad2653d477, type: 3}
   - _key: EarSpawner
-    _asset: {instanceID: 0}
+    _asset: {fileID: 7924763236045785244, guid: cc5c0b236b01c174985b0004b3e3b29f, type: 3}
   - _key: EyeSpawner
     _asset: {fileID: 677092266482001678, guid: ba4084eebaee9c94399cd7528ebf78ab, type: 3}
   - _key: EyeTrajectoryPoint
