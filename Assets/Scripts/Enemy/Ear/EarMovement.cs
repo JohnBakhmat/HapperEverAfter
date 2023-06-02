@@ -1,7 +1,4 @@
-﻿using System;
-
-using UnityEngine;
-
+﻿using UnityEngine;
 using Pathfinding;
 
 namespace Enemy.Ear {
@@ -35,12 +32,11 @@ namespace Enemy.Ear {
                 jumpCooldownTimer = 0f;
 
             if (detection.dState == DetectionState.Detected) Chase();
-
+            
             var distanceBack = Vector2.Distance(transform.position, idlePosition.position);
-            Debug.Log(distanceBack);
             if (detection.dState == DetectionState.Lost 
                 &&  distanceBack > 4f
-                ) ReturnToIdle();
+               ) ReturnToIdle();
         }
 
         private void Chase() {
