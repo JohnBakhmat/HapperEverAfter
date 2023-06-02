@@ -1,7 +1,7 @@
 using UnityEngine;
 
 namespace Object {
-    public class PlayerSpawner : MonoBehaviour {
+    public class ObjectSpawner : MonoBehaviour {
         [SerializeField] private GameObject player;
 
         private void Start() {
