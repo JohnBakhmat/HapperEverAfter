@@ -42,6 +42,14 @@ ScriptedImporter:
     _asset: {fileID: 5734668247200675264, guid: e606f50e0e0def74a983ae30a59c1c25, type: 3}
   - _key: Start
     _asset: {fileID: 3533351219328915721, guid: 517fdb4fec9c06441b81a4acc13755b7, type: 3}
+  - _key: Tree
+    _asset: {fileID: 1036987527985919423, guid: a62a64d750f7e964998b98ad2653d477, type: 3}
+  - _key: EarSpawner
+    _asset: {instanceID: 0}
+  - _key: EyeSpawner
+    _asset: {fileID: 677092266482001678, guid: ba4084eebaee9c94399cd7528ebf78ab, type: 3}
+  - _key: EyeTrajectoryPoint
+    _asset: {instanceID: 0}
   _enumGenerate: 1
   _enumPath: 
   _enumNamespace: 
