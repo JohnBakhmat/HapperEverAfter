@@ -1,6 +1,9 @@
+using System;
+
 using Player;
 
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 namespace Enemy.Eyeball {
     public class EyeballDetection : Detector {
@@ -11,9 +14,20 @@ namespace Enemy.Eyeball {
         [SerializeField] private float detectionGain = 0.2f;
         [SerializeField] private LayerMask layer;
 
+        private void Start() {
+            light = FindObjectOfType<Light2D>().gameObject;
+        }
+
         public void Flip(bool flip) {
             mainRay.x = flip ? -Mathf.Abs(mainRay.x) : Mathf.Abs(mainRay.x);
+            light.transform.rotation = new Quaternion(
+                light.transform.rotation.x,
+                light.transform.rotation.y,
+                !flip? -Math.Abs(light.transform.rotation.z) : Math.Abs(light.transform.rotation.z),
+                light.transform.rotation.w);
         }
+
+        public GameObject light;
 
         protected override void Detect() {
             var angle = -rayAngle / 2f;

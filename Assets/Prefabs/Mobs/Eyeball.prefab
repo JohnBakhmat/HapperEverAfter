@@ -376,6 +376,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   nextPoint: 0
+  ldtkFields: {fileID: 0}
 --- !u!1 &1069541591353471803
 GameObject:
   m_ObjectHideFlags: 0
@@ -667,7 +668,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 7b0bba6a9b6960a4fb500a75d4a4caa0, type: 3}
+  m_Sprite: {fileID: -1328497303, guid: 2914cc09fbb293e408a2af8caad3658b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
