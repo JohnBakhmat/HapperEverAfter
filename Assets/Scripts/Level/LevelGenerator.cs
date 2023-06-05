@@ -5,6 +5,8 @@ using LDtkUnity;
 
 using Object;
 
+using UnityEditor;
+
 using UnityEngine;
 
 namespace Level {
@@ -16,7 +18,6 @@ namespace Level {
         [SerializeField] private Vector3 gap = new(0f, 0f, 0f);
         [SerializeField] private int pivotDirection = -1;
         private Vector3 pivot = Vector3.zero;
-
 
         private void Start() {
             GenerateLevel();
@@ -30,6 +31,8 @@ namespace Level {
             GenerateRooms();
             ConnectPortals();
         }
+        
+
 
         private void SpawnRoom(RoomDto roomDto) {
             var size = roomDto.levelComponent.Size;

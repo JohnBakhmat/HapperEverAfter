@@ -356,6 +356,7 @@ MonoBehaviour:
   layer:
     serializedVersion: 2
     m_Bits: 320
+  light: {fileID: 0}
 --- !u!114 &7670934215488116711
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -16,5 +16,5 @@ MonoBehaviour:
   _customPhysicsSprite: {fileID: 21300000, guid: a0ec3126b00c562449ef4e99a4da11fc, type: 3}
   _tilemapTag: Untagged
   _tilemapLayerMask: 6
-  _physicsMaterial: {fileID: 6200000, guid: 828f3297e8e7a0648b04d853e917e372, type: 2}
+  _physicsMaterial: {fileID: 0}
   _gameObject: {fileID: 0}

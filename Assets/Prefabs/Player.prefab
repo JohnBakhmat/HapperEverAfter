@@ -208,7 +208,7 @@ Transform:
   - {fileID: 607216868597976367}
   - {fileID: 1633490125071654785}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &6750468000433920594
 SpriteRenderer:
@@ -313,7 +313,7 @@ Rigidbody2D:
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 3
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 828f3297e8e7a0648b04d853e917e372, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -449,7 +449,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5afba2cb2aa94846a8394f35439fe5c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_JumpForce: 600
+  m_JumpForce: 700
   m_CrouchSpeed: 0.36
   m_MovementSmoothing: 0.05
   m_AirControl: 1
@@ -499,7 +499,7 @@ MonoBehaviour:
   controller: {fileID: 3193057910752289882}
   stealth: {fileID: 8091782466754160022}
   sprintSpeedModifier: 1.75
-  moveSpeed: 20
+  moveSpeed: 35
   loundness: 10
 --- !u!114 &4972409361585766968
 MonoBehaviour:
