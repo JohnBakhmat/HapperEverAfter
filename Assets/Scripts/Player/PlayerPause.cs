@@ -17,9 +17,7 @@ namespace Player {
         }
 
         private void Start() {
-            if (!pauseScreen) {
-                pauseScreen = FindObjectOfType<PauseScreen>();
-            }
+            if (!pauseScreen) pauseScreen = FindObjectOfType<PauseScreen>();
         }
 
         public void Unpause() {

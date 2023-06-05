@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+
 using Pathfinding;
 
 namespace Enemy.Ear {
@@ -12,7 +13,7 @@ namespace Enemy.Ear {
         [SerializeField] private EarDetection detection;
         [SerializeField] private Transform idlePosition;
         [SerializeField] private AIDestinationSetter destinationSetter;
-        
+
         private bool isJumping;
         private bool canJump => jumpCooldownTimer == 0;
 
@@ -32,10 +33,10 @@ namespace Enemy.Ear {
                 jumpCooldownTimer = 0f;
 
             if (detection.dState == DetectionState.Detected) Chase();
-            
+
             var distanceBack = Vector2.Distance(transform.position, idlePosition.position);
-            if (detection.dState == DetectionState.Lost 
-                &&  distanceBack > 4f
+            if (detection.dState == DetectionState.Lost
+                && distanceBack > 4f
                ) ReturnToIdle();
         }
 
@@ -43,6 +44,7 @@ namespace Enemy.Ear {
             destinationSetter.target = GameObject.FindGameObjectWithTag("Player").transform;
             isJumping = true;
         }
+
         private void ReturnToIdle() {
             destinationSetter.target = idlePosition;
             isJumping = true;
@@ -57,13 +59,13 @@ namespace Enemy.Ear {
 
         private void Jump() {
             var up = aiPath.targetDirection.normalized.y > 0 ? 1 : -1;
-            
-            
+
+
             var direction = new Vector3(
-                aiPath.targetDirection.normalized.x * jumpForce, 
-                up * yJumpForce, 
+                aiPath.targetDirection.normalized.x * jumpForce,
+                up * yJumpForce,
                 0f
-                );
+            );
 
             rb.AddForce(direction, ForceMode2D.Impulse);
             jumpCooldownTimer = jumpCooldown;

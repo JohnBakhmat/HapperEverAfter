@@ -21,13 +21,13 @@ namespace UI {
             group.interactable = false;
             group.blocksRaycasts = false;
         }
-        
+
         public void Show() {
             group.alpha = 1;
             group.interactable = true;
             group.blocksRaycasts = true;
         }
-        
+
         private void Start() {
             group = GetComponent<CanvasGroup>();
             Hide();

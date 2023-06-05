@@ -20,9 +20,9 @@ namespace Enemy.Eyeball {
         }
 
         private void UpdateState() {
-            var half= dMax / 2;
-            
-            if(dAmount >= half)
+            var half = dMax / 2;
+
+            if (dAmount >= half)
                 dState = DetectionState.Detected;
             else if (dAmount <= half)
                 dState = DetectionState.Lost;

@@ -12,6 +12,7 @@ namespace Enemy.Ear {
         [SerializeField] private LayerMask playerLayer;
         [SerializeField] private Vector2 raycastOrigin;
         [SerializeField] private float detectionPowerGain = 2f;
+
         protected override void Detect() {
             var raycastAngle = spreadAngle / raycastDensity;
             for (var i = 0; i < raycastDensity; i++) {

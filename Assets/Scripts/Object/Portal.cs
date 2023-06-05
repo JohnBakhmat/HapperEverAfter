@@ -14,7 +14,7 @@ namespace Object {
         protected override void Interact(PlayerInteraction caller) {
             if (!IsConnected) return;
             caller.transform.position = target.transform.position;
-            if(!onEnterEffectAnimator)
+            if (!onEnterEffectAnimator)
                 onEnterEffectAnimator.SetBool("IsActive", true);
         }
 

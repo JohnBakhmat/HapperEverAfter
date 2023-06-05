@@ -31,7 +31,6 @@ namespace Level {
             GenerateRooms();
             ConnectPortals();
         }
-        
 
 
         private void SpawnRoom(RoomDto roomDto) {
