@@ -1,0 +1,20 @@
+{
+	"identifier": "Menu",
+	"uniqueIdentifer": "d8fe6a70-ed50-11ed-a1df-e5cfce03492a",
+	"x": -1,
+	"y": -1,
+	"width": 368,
+	"height": 384,
+	"bgColor": "#696A79",
+	"neighbourLevels": [],
+	"customFields": {
+		"isItemRoom": false,
+		"isUnique": true,
+		"isRequired": true,
+		"isSpawnable": true
+	},
+	"layers": [
+		"Prototype.png"
+	],
+	"entities" : {}
+}

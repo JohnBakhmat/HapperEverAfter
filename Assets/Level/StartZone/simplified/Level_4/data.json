@@ -1,0 +1,152 @@
+{
+	"identifier": "Level_4",
+	"uniqueIdentifer": "9eb86470-c640-11ed-936a-498e1f0e4215",
+	"x": -1,
+	"y": -1,
+	"width": 1120,
+	"height": 448,
+	"bgColor": "#696A79",
+	"neighbourLevels": [],
+	"customFields": {
+		"isItemRoom": false,
+		"isUnique": false,
+		"isRequired": false,
+		"isSpawnable": true
+	},
+	"layers": [
+		"Prototype.png"
+	],
+	"entities": {
+		"Spikes": [
+			{
+				"id": "Spikes",
+				"iid": "ed264670-ed50-11ed-bae8-31cd04fb5d76",
+				"layer": "Entities",
+				"x": 616,
+				"y": 264,
+				"width": 16,
+				"height": 16,
+				"color": 15389866,
+				"customFields": {
+					"Facing": "Left"
+				}
+			},
+			{
+				"id": "Spikes",
+				"iid": "f0d74080-ed50-11ed-bae8-a763b09b0585",
+				"layer": "Entities",
+				"x": 584,
+				"y": 200,
+				"width": 16,
+				"height": 16,
+				"color": 15389866,
+				"customFields": {
+					"Facing": "Right"
+				}
+			},
+			{
+				"id": "Spikes",
+				"iid": "f15ff880-ed50-11ed-bae8-73144f9cc85c",
+				"layer": "Entities",
+				"x": 584,
+				"y": 184,
+				"width": 16,
+				"height": 16,
+				"color": 15389866,
+				"customFields": {
+					"Facing": "Right"
+				}
+			},
+			{
+				"id": "Spikes",
+				"iid": "f87d90a0-ed50-11ed-bae8-41bbff8e0282",
+				"layer": "Entities",
+				"x": 520,
+				"y": 216,
+				"width": 16,
+				"height": 16,
+				"color": 15389866,
+				"customFields": {
+					"Facing": "Down"
+				}
+			},
+			{
+				"id": "Spikes",
+				"iid": "f89d74b0-ed50-11ed-bae8-e5e776813639",
+				"layer": "Entities",
+				"x": 536,
+				"y": 216,
+				"width": 16,
+				"height": 16,
+				"color": 15389866,
+				"customFields": {
+					"Facing": "Down"
+				}
+			},
+			{
+				"id": "Spikes",
+				"iid": "f8cbfec0-ed50-11ed-bae8-890656b9ffec",
+				"layer": "Entities",
+				"x": 552,
+				"y": 216,
+				"width": 16,
+				"height": 16,
+				"color": 15389866,
+				"customFields": {
+					"Facing": "Down"
+				}
+			}
+		],
+		"JumpPad": [
+			{
+				"id": "JumpPad",
+				"iid": "f786d490-ed50-11ed-bae8-117c456e7209",
+				"layer": "Entities",
+				"x": 536,
+				"y": 304,
+				"width": 16,
+				"height": 8,
+				"color": 12087120,
+				"customFields": {
+					"Facing": "Up"
+				}
+			}
+		],
+		"Portal": [
+			{
+				"id": "Portal",
+				"iid": "955234d0-ed50-11ed-a991-fb7d80734e16",
+				"layer": "Entities",
+				"x": 424,
+				"y": 280,
+				"width": 16,
+				"height": 32,
+				"color": 3111614,
+				"customFields": {
+					"EntityType": "Portal",
+					"PortalType": "Out",
+					"IsBossRoom": false,
+					"IsFinish": false,
+					"IsStart": false
+				}
+			},
+			{
+				"id": "Portal",
+				"iid": "96607080-ed50-11ed-a991-67cba6cfe8f6",
+				"layer": "Entities",
+				"x": 520,
+				"y": 152,
+				"width": 16,
+				"height": 32,
+				"color": 3111614,
+				"customFields": {
+					"EntityType": "Portal",
+					"PortalType": "In",
+					"IsBossRoom": false,
+					"IsFinish": false,
+					"IsStart": false
+				}
+			}
+		]
+	}
+}

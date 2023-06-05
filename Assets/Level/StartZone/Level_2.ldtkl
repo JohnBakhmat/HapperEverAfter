@@ -221,6 +221,31 @@
 					]
 				}
 			]
+		},
+		{
+			"__identifier": "Regions",
+			"__type": "Entities",
+			"__cWid": 46,
+			"__cHei": 25,
+			"__gridSize": 16,
+			"__opacity": 1,
+			"__pxTotalOffsetX": 0,
+			"__pxTotalOffsetY": 0,
+			"__tilesetDefUid": null,
+			"__tilesetRelPath": null,
+			"iid": "6657ffa1-ed50-11ed-abf3-bff1a55d686e",
+			"levelId": 596,
+			"layerDefUid": 632,
+			"pxOffsetX": 0,
+			"pxOffsetY": 0,
+			"visible": true,
+			"optionalRules": [],
+			"intGridCsv": [],
+			"autoLayerTiles": [],
+			"seed": 4977116,
+			"overrideTilesetUid": null,
+			"gridTiles": [],
+			"entityInstances": []
 		}
 	],
 	"__neighbours": []

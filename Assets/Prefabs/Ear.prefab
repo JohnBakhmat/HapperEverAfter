@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 7625450288842316198}
   - component: {fileID: 7232849107737449104}
   - component: {fileID: 7784559701895650343}
+  - component: {fileID: 3052492900378333954}
   m_Layer: 0
   m_Name: Ear
   m_TagString: Untagged
@@ -171,6 +172,19 @@ MonoBehaviour:
   detection: {fileID: 6848533077762409359}
   idlePosition: {fileID: 0}
   destinationSetter: {fileID: 0}
+--- !u!114 &3052492900378333954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7924763236045785244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed8617309327d734c87d64eb7f464bca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  touchDamage: -35
 --- !u!1 &8208029093143503814
 GameObject:
   m_ObjectHideFlags: 0

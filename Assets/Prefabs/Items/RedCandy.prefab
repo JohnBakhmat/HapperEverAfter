@@ -34,7 +34,7 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 12
+  m_RootOrder: 14
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2887136165800884996
 SpriteRenderer:
@@ -223,4 +223,4 @@ MonoBehaviour:
   canUseNow: 1
   isOneTimeUse: 1
   icon: {fileID: 4503973885825846514, guid: f21a569fbf032ec42b77dca0c29772f3, type: 3}
-  damageHeal: 10
+  damageHeal: 45

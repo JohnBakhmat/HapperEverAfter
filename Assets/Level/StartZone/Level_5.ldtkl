@@ -2457,6 +2457,31 @@
 					"fieldInstances": []
 				}
 			]
+		},
+		{
+			"__identifier": "Regions",
+			"__type": "Entities",
+			"__cWid": 101,
+			"__cHei": 38,
+			"__gridSize": 16,
+			"__opacity": 1,
+			"__pxTotalOffsetX": 0,
+			"__pxTotalOffsetY": 0,
+			"__tilesetDefUid": null,
+			"__tilesetRelPath": null,
+			"iid": "66589be0-ed50-11ed-abf3-555f8a45a973",
+			"levelId": 599,
+			"layerDefUid": 632,
+			"pxOffsetX": 0,
+			"pxOffsetY": 0,
+			"visible": true,
+			"optionalRules": [],
+			"intGridCsv": [],
+			"autoLayerTiles": [],
+			"seed": 5921354,
+			"overrideTilesetUid": null,
+			"gridTiles": [],
+			"entityInstances": []
 		}
 	],
 	"__neighbours": []

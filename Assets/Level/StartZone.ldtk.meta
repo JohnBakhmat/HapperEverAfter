@@ -17,7 +17,7 @@ ScriptedImporter:
   _intGridValueColorsVisible: 0
   _useCompositeCollider: 1
   _createBackgroundColor: 0
-  _createLevelBoundsTrigger: 0
+  _createLevelBoundsTrigger: 1
   _intGridValues:
   - _key: Prototype_1
     _asset: {fileID: 11400000, guid: cfc2ad1db77ce1a41b2c5f04f8f6247b, type: 2}
@@ -50,6 +50,8 @@ ScriptedImporter:
     _asset: {fileID: 3533351219328915721, guid: cb07dae40f6796244af47563eb56fccd, type: 3}
   - _key: EyeTrajectoryPoint
     _asset: {instanceID: 0}
+  - _key: RectRegion
+    _asset: {fileID: 6858088978312783676, guid: bc640a372262b4942a6ad20faf2c3607, type: 3}
   _enumGenerate: 1
   _enumPath: 
   _enumNamespace: 

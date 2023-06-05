@@ -125,6 +125,7 @@ GameObject:
   - component: {fileID: 3486640663258261046}
   - component: {fileID: 6161279463172866229}
   - component: {fileID: 7670934215488116711}
+  - component: {fileID: 5900696476120181649}
   m_Layer: 0
   m_Name: Eyeball
   m_TagString: Untagged
@@ -148,7 +149,7 @@ Transform:
   - {fileID: 6015374414910002266}
   - {fileID: 3951424053762795462}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &9198077453391049365
 MonoBehaviour:
@@ -260,7 +261,7 @@ MonoBehaviour:
   layer:
     serializedVersion: 2
     m_Bits: 320
-  light: {fileID: 461856942615388984}
+  lightBeam: {fileID: 3951424053762795462}
 --- !u!114 &7670934215488116711
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -280,6 +281,19 @@ MonoBehaviour:
   - {fileID: 0}
   nextPoint: 0
   ldtkFields: {fileID: 0}
+--- !u!114 &5900696476120181649
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 677092266482001678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed8617309327d734c87d64eb7f464bca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  touchDamage: -10
 --- !u!1 &1069541591353471803
 GameObject:
   m_ObjectHideFlags: 0

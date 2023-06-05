@@ -1,0 +1,70 @@
+{
+	"identifier": "Level_2",
+	"uniqueIdentifer": "6dcb9ff0-ed50-11ed-bae8-f968db5d6c38",
+	"x": -1,
+	"y": -1,
+	"width": 736,
+	"height": 400,
+	"bgColor": "#696A79",
+	"neighbourLevels": [],
+	"customFields": {
+		"isItemRoom": true,
+		"isUnique": false,
+		"isRequired": false,
+		"isSpawnable": true
+	},
+	"layers": [
+		"Prototype.png"
+	],
+	"entities": {
+		"Item_Spawner": [
+			{
+				"id": "Item_Spawner",
+				"iid": "bea3e220-ed50-11ed-bae8-499a39517ab5",
+				"layer": "Entities",
+				"x": 312,
+				"y": 168,
+				"width": 16,
+				"height": 16,
+				"color": 14984818,
+				"customFields" : {}
+			}
+		],
+		"Portal": [
+			{
+				"id": "Portal",
+				"iid": "8607de80-ed50-11ed-a991-5fa833daaccc",
+				"layer": "Entities",
+				"x": 216,
+				"y": 152,
+				"width": 16,
+				"height": 32,
+				"color": 3111614,
+				"customFields": {
+					"EntityType": "Portal",
+					"PortalType": "In",
+					"IsBossRoom": false,
+					"IsFinish": false,
+					"IsStart": false
+				}
+			},
+			{
+				"id": "Portal",
+				"iid": "8bda0fc0-ed50-11ed-bd76-09bd46224140",
+				"layer": "Entities",
+				"x": 408,
+				"y": 152,
+				"width": 16,
+				"height": 32,
+				"color": 3111614,
+				"customFields": {
+					"EntityType": "Portal",
+					"PortalType": "Out",
+					"IsBossRoom": false,
+					"IsFinish": false,
+					"IsStart": false
+				}
+			}
+		]
+	}
+}
