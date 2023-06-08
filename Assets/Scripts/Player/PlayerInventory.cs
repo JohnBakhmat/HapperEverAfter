@@ -38,8 +38,8 @@ namespace Player {
 
 
         private void Update() {
-            if (Input.GetKeyDown(KeyCode.G)) Drop();
-            if (Input.GetKeyDown(KeyCode.F)) Use();
+            if (Input.GetButtonDown("Drop")) Drop();
+            if (Input.GetButtonDown("Use")) Use();
         }
     }
 }

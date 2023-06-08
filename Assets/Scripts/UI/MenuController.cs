@@ -6,5 +6,9 @@ namespace UI {
         public void OnPlay() {
             SceneManager.LoadScene("Level");
         }
+
+        public void OnClose() {
+            Application.Quit();
+        }
     }
 }
