@@ -1,17 +1,15 @@
-﻿using System;
-
-using Player;
+﻿using Player;
 
 using UnityEngine;
 
 namespace Level {
     public class Water : MonoBehaviour {
+        [SerializeField] private float damage = 10f;
         protected void OnTriggerStay2D(Collider2D other) {
             if(other.CompareTag("Player")) {
-                PlayerHealth health;
-                var hasHealth = other.TryGetComponent<PlayerHealth>(out health);
+                var hasHealth = other.TryGetComponent(out PlayerHealth health);
                 if (hasHealth) {
-                    health.TakeDamageHeal(+10f, gameObject);
+                    health.TakeDamage(damage, "Water");
                 }
             }
         }

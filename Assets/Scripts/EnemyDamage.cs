@@ -9,7 +9,7 @@ public class EnemyDamage : MonoBehaviour {
         if (collider.CompareTag("Player")) {
             var isHidden = collider.GetComponent<PlayerStealth>().IsHidden;
             if (!isHidden)
-                collider.GetComponent<PlayerHealth>().TakeDamage(touchDamage, gameObject);
+                collider.GetComponent<PlayerHealth>().TakeDamage(touchDamage, gameObject.name);
         }
     }
 }

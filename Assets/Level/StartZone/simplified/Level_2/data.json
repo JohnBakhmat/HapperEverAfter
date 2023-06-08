@@ -65,6 +65,30 @@
 					"IsStart": false
 				}
 			}
+		],
+		"RectRegion": [
+			{
+				"id": "RectRegion",
+				"iid": "c2d4fa70-ed50-11ed-8495-d14c9d9a54cc",
+				"layer": "Regions",
+				"x": 264,
+				"y": 184,
+				"width": 48,
+				"height": 16,
+				"color": 7552569,
+				"customFields" : {}
+			},
+			{
+				"id": "RectRegion",
+				"iid": "c3cbdd90-ed50-11ed-8495-7d4e08f71fa1",
+				"layer": "Regions",
+				"x": 352,
+				"y": 184,
+				"width": 32,
+				"height": 16,
+				"color": 7552569,
+				"customFields" : {}
+			}
 		]
 	}
 }

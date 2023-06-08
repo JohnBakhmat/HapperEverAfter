@@ -14,7 +14,7 @@ namespace Player {
             if(!death) death = gameObject.GetComponent<PlayerDeath>();
         }
         
-        public void TakeDamageHeal(float amount, GameObject source) {
+        public void TakeDamageHeal(float amount, string source) {
             if (amount < 0) {
                 TakeDamage(Math.Abs(amount),source);
             }
@@ -23,12 +23,12 @@ namespace Player {
             }
         }
 
-        public void TakeDamage(float amount, GameObject source) {
+        public void TakeDamage(float amount, string source) {
             health -= amount;
-            if (health <= 0f) death.Die(source.name);
+            if (health <= 0f) death.Die(source);
         }
 
-        public void Heal(float amount, GameObject source) {
+        public void Heal(float amount, string source) {
             health += amount;
             if (health > 100f) health = 100f;
         }

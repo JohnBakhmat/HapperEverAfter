@@ -78,6 +78,19 @@
 				"color": 4027193,
 				"customFields" : {}
 			}
+		],
+		"RectRegion": [
+			{
+				"id": "RectRegion",
+				"iid": "d3108e90-ed50-11ed-8495-73580fd93724",
+				"layer": "Regions",
+				"x": 184,
+				"y": 344,
+				"width": 336,
+				"height": 128,
+				"color": 7552569,
+				"customFields" : {}
+			}
 		]
 	}
 }

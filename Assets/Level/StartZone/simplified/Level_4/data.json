@@ -147,6 +147,41 @@
 					"IsStart": false
 				}
 			}
+		],
+		"RectRegion": [
+			{
+				"id": "RectRegion",
+				"iid": "b6c64720-ed50-11ed-8495-716f7987b739",
+				"layer": "Regions",
+				"x": 840,
+				"y": 344,
+				"width": 560,
+				"height": 16,
+				"color": 7552569,
+				"customFields" : {}
+			},
+			{
+				"id": "RectRegion",
+				"iid": "b7faa870-ed50-11ed-8495-f73c4e8ebbb4",
+				"layer": "Regions",
+				"x": 744,
+				"y": 216,
+				"width": 48,
+				"height": 16,
+				"color": 7552569,
+				"customFields" : {}
+			},
+			{
+				"id": "RectRegion",
+				"iid": "ba13eb80-ed50-11ed-8495-5717626eac3a",
+				"layer": "Regions",
+				"x": 152,
+				"y": 328,
+				"width": 336,
+				"height": 48,
+				"color": 7552569,
+				"customFields" : {}
+			}
 		]
 	}
 }

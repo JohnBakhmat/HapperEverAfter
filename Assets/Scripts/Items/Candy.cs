@@ -8,7 +8,7 @@ namespace Items {
 
         protected override void Action(PlayerInventory player) {
             var health = player.gameObject.GetComponent<PlayerHealth>();
-            health.TakeDamageHeal(damageHeal, gameObject);
+            health.TakeDamageHeal(damageHeal, "Cavities");
         }
     }
 }

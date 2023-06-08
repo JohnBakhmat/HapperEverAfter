@@ -267,6 +267,30 @@
 					"Facing": "Left"
 				}
 			}
+		],
+		"RectRegion": [
+			{
+				"id": "RectRegion",
+				"iid": "682b4ac0-ed50-11ed-8495-d902d0e4448e",
+				"layer": "Regions",
+				"x": 376,
+				"y": 240,
+				"width": 144,
+				"height": 32,
+				"color": 7552569,
+				"customFields" : {}
+			},
+			{
+				"id": "RectRegion",
+				"iid": "8015ba80-ed50-11ed-8495-adace769c4ae",
+				"layer": "Regions",
+				"x": 1512,
+				"y": 296,
+				"width": 592,
+				"height": 80,
+				"color": 7552569,
+				"customFields" : {}
+			}
 		]
 	}
 }

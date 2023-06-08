@@ -169,6 +169,41 @@
 				"color": 16777215,
 				"customFields" : {}
 			}
+		],
+		"RectRegion": [
+			{
+				"id": "RectRegion",
+				"iid": "96f5e630-ed50-11ed-8495-23329938a5e2",
+				"layer": "Regions",
+				"x": 176,
+				"y": 386,
+				"width": 347,
+				"height": 33,
+				"color": 7552569,
+				"customFields" : {}
+			},
+			{
+				"id": "RectRegion",
+				"iid": "adbfa3b0-ed50-11ed-8495-4fbc9492ed05",
+				"layer": "Regions",
+				"x": 392,
+				"y": 376,
+				"width": 48,
+				"height": 16,
+				"color": 7552569,
+				"customFields" : {}
+			},
+			{
+				"id": "RectRegion",
+				"iid": "b0852c50-ed50-11ed-8495-b353205874ab",
+				"layer": "Regions",
+				"x": 632,
+				"y": 360,
+				"width": 144,
+				"height": 80,
+				"color": 7552569,
+				"customFields" : {}
+			}
 		]
 	}
 }
