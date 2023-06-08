@@ -15,9 +15,23 @@ namespace Player {
         }
         
         public void TakeDamageHeal(float amount, GameObject source) {
-            health += amount;
-            if (health > 100f) health = 100f;
+            if (amount < 0) {
+                TakeDamage(Math.Abs(amount),source);
+            }
+            else {
+                Heal(Math.Abs(amount), source);
+            }
+        }
+
+        public void TakeDamage(float amount, GameObject source) {
+            health -= amount;
             if (health <= 0f) death.Die(source.name);
         }
+
+        public void Heal(float amount, GameObject source) {
+            health += amount;
+            if (health > 100f) health = 100f;
+        }
+        
     }
 }

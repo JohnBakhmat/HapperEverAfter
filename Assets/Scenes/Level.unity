@@ -123,17 +123,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!114 &774902372 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4246078310424000383, guid: a1a96964fbb3d644e84ea0eb2cd35e52, type: 3}
-  m_PrefabInstance: {fileID: 1591871737}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 78396926cbbfc4ac3b48fc5fc34a87d1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &921519940
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -172,7 +161,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6189268278841045747, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00043582916
+      value: 0.00021886826
       objectReference: {fileID: 0}
     - target: {fileID: 6189268278841045747, guid: 2354f13a2b549bf41a440b2ede0c9693, type: 3}
       propertyPath: m_LocalPosition.z
@@ -249,11 +238,10 @@ MonoBehaviour:
   - {fileID: -7825302295441280094, guid: fb576964e40fcb84aab5de56bc2389d2, type: 3}
   - {fileID: 7193992676088138839, guid: 8e81b6c0fd673494f90c1f3e7a7ac5d8, type: 3}
   roomCount: 4
-  seed: GOD IM SO TIRED
-  useRandomSeed: 0
+  seed: 
+  useRandomSeed: 1
   gap: {x: 0, y: 5, z: 0}
   pivotDirection: 1
-  aStart: {fileID: 774902372}
 --- !u!4 &1018224689
 Transform:
   m_ObjectHideFlags: 0

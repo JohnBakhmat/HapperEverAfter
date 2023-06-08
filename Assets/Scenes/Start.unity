@@ -592,7 +592,7 @@ PrefabInstance:
     - target: {fileID: -4389254616605035120, guid: 31902f1df57dabc47bba99c1943f19bf, type: 3}
       propertyPath: m_ColliderPaths.Array.data[0].m_Collider
       value: 
-      objectReference: {fileID: 619353002}
+      objectReference: {fileID: 0}
     - target: {fileID: -4389254616605035120, guid: 31902f1df57dabc47bba99c1943f19bf, type: 3}
       propertyPath: m_CompositePaths.m_Paths.Array.data[0].Array.size
       value: 4
@@ -882,11 +882,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: -1934345717165055291, guid: 31902f1df57dabc47bba99c1943f19bf, type: 3}
---- !u!19719996 &619353002 stripped
-TilemapCollider2D:
-  m_CorrespondingSourceObject: {fileID: 8638251968428242393, guid: 31902f1df57dabc47bba99c1943f19bf, type: 3}
-  m_PrefabInstance: {fileID: 619353001}
-  m_PrefabAsset: {fileID: 0}
 --- !u!19719996 &619353003 stripped
 TilemapCollider2D:
   m_CorrespondingSourceObject: {fileID: 8116542739467656717, guid: 31902f1df57dabc47bba99c1943f19bf, type: 3}
@@ -1117,7 +1112,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1194587058
 RectTransform:
   m_ObjectHideFlags: 0

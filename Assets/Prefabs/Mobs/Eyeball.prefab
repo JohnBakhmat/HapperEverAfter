@@ -293,7 +293,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed8617309327d734c87d64eb7f464bca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  touchDamage: -10
+  touchDamage: 10
 --- !u!1 &1069541591353471803
 GameObject:
   m_ObjectHideFlags: 0
