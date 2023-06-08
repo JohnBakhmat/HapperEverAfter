@@ -245,7 +245,36 @@
 			"seed": 4977116,
 			"overrideTilesetUid": null,
 			"gridTiles": [],
-			"entityInstances": []
+			"entityInstances": [
+				{
+					"__identifier": "RectRegion",
+					"__grid": [16,11],
+					"__pivot": [0.5,0.5],
+					"__tags": ["region"],
+					"__tile": null,
+					"__smartColor": "#733E39",
+					"iid": "c2d4fa70-ed50-11ed-8495-d14c9d9a54cc",
+					"width": 48,
+					"height": 16,
+					"defUid": 631,
+					"px": [264,184],
+					"fieldInstances": []
+				},
+				{
+					"__identifier": "RectRegion",
+					"__grid": [22,11],
+					"__pivot": [0.5,0.5],
+					"__tags": ["region"],
+					"__tile": null,
+					"__smartColor": "#733E39",
+					"iid": "c3cbdd90-ed50-11ed-8495-7d4e08f71fa1",
+					"width": 32,
+					"height": 16,
+					"defUid": 631,
+					"px": [352,184],
+					"fieldInstances": []
+				}
+			]
 		}
 	],
 	"__neighbours": []

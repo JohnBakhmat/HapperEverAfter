@@ -939,7 +939,50 @@
 			"seed": 1235412,
 			"overrideTilesetUid": null,
 			"gridTiles": [],
-			"entityInstances": []
+			"entityInstances": [
+				{
+					"__identifier": "RectRegion",
+					"__grid": [52,21],
+					"__pivot": [0.5,0.5],
+					"__tags": ["region"],
+					"__tile": null,
+					"__smartColor": "#733E39",
+					"iid": "b6c64720-ed50-11ed-8495-716f7987b739",
+					"width": 560,
+					"height": 16,
+					"defUid": 631,
+					"px": [840,344],
+					"fieldInstances": []
+				},
+				{
+					"__identifier": "RectRegion",
+					"__grid": [46,13],
+					"__pivot": [0.5,0.5],
+					"__tags": ["region"],
+					"__tile": null,
+					"__smartColor": "#733E39",
+					"iid": "b7faa870-ed50-11ed-8495-f73c4e8ebbb4",
+					"width": 48,
+					"height": 16,
+					"defUid": 631,
+					"px": [744,216],
+					"fieldInstances": []
+				},
+				{
+					"__identifier": "RectRegion",
+					"__grid": [9,20],
+					"__pivot": [0.5,0.5],
+					"__tags": ["region"],
+					"__tile": null,
+					"__smartColor": "#733E39",
+					"iid": "ba13eb80-ed50-11ed-8495-5717626eac3a",
+					"width": 336,
+					"height": 48,
+					"defUid": 631,
+					"px": [152,328],
+					"fieldInstances": []
+				}
+			]
 		}
 	],
 	"__neighbours": []

@@ -764,7 +764,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c7095ce457542e0819bd4da7c041f8c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  group: {fileID: 0}
+  group: {fileID: 9020923121085730618}
 --- !u!225 &9020923121085730618
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -966,7 +966,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e0652b7ba8a3fc439185fdd19092bcb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  group: {fileID: 0}
+  group: {fileID: 162340614478050560}
   deathText: {fileID: 8986370535184609151}
 --- !u!225 &162340614478050560
 CanvasGroup:

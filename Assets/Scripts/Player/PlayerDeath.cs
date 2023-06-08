@@ -18,10 +18,14 @@ namespace Player {
             deathScreen.Trigger(killer);
         }
 
-
+        
         private void Update() {
             //DEBUG
             if (Input.GetKeyDown(KeyCode.O)) Die();
+
+            if (!deathScreen) {
+                deathScreen = FindObjectOfType<DeathScreen>();
+            }
         }
     }
 }

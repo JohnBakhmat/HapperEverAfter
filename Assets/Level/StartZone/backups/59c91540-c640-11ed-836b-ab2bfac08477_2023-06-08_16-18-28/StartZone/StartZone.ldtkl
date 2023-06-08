@@ -995,7 +995,22 @@
 			"seed": 5121239,
 			"overrideTilesetUid": null,
 			"gridTiles": [],
-			"entityInstances": []
+			"entityInstances": [
+				{
+					"__identifier": "RectRegion",
+					"__grid": [11,21],
+					"__pivot": [0.5,0.5],
+					"__tags": ["region"],
+					"__tile": null,
+					"__smartColor": "#733E39",
+					"iid": "d3108e90-ed50-11ed-8495-73580fd93724",
+					"width": 336,
+					"height": 128,
+					"defUid": 631,
+					"px": [184,344],
+					"fieldInstances": []
+				}
+			]
 		}
 	],
 	"__neighbours": []

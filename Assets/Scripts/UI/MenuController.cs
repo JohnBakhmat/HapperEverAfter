@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 namespace UI {
     public class MenuController : MonoBehaviour {
         public void OnPlay() {
-            SceneManager.LoadScene("Level");
+            SceneManager.LoadSceneAsync("Level");
         }
 
         public void OnClose() {

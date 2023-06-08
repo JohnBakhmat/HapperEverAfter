@@ -31,7 +31,7 @@ namespace Enemy.Eyeball {
         }
 
         private void UpdateUI() {
-            dUI.SetDetectionProgress(dAmount / dMax);
+            dUI.SetDetectionProgress(dAmount / dMax * 100);
         }
 
 
